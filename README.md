@@ -17,3 +17,14 @@ types of experiments, in which we conduct multiple random trials to
 understand the likely outcomes, Monte Carlo experiments.</p>
 <p>You can find out more about the Birthday Paradox at <a>https://en.
 wikipedia.org/wiki/Birthday_problem</a>.</p>
+
+## #3 Bitmap Message
+<p>This program uses a multiline string as a <i>bitmap</i>, a 2D image with 
+only two possible colours for each pixel, to determine how it should 
+display a message from the user. In this bitmap, space characters represent 
+an empty space, and all other cahracters are replaced by characters in the 
+users message. The provided bitmap resembles a world map, but you can 
+change this to any image you would like. The binary simplicity of the 
+space-or-message-characters system makes it good for beginners. Try 
+experimenting with different messages to see what the results look like!
+</p>
