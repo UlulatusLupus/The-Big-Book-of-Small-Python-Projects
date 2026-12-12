@@ -3,7 +3,12 @@
 ## Introduction
 
 ## #1 Bagels
-<p>In Bagels, a detective logic game, you must guess a secret three-digit number based on clues. The game offers one of the following hints in response to your guess: "Pico" when your guess has a correct digit in the wrong place, "Fermi" when your guess has a correct digit in the correct place, and "Bagels" if your guess has no correct digits. You have 10 tries to guess the secret number.</p>
+<p>In Bagels, a detective logic game, you must guess a secret three-digit 
+number based on clues. The game offers one of the following hints in response 
+to your guess: &quot;Pico&quot; when your guess has a correct digit in the 
+wrong place, &quot;Fermi&quot; when your guess has a correct digit in the 
+correct place, and &quot;Bagels&quot; if your guess has no correct digits. 
+You have 10 tries to guess the secret number.</p>
 
 ### How It Works
 <p>Keep in mind that this program uses not integer values but rather string 
@@ -67,3 +72,28 @@ from <code>0</code> to a number larger than <code>len(message)</code>, the
 expression <code>i % len(message)</code> evaluates to <code>0</code> again. 
 This causes <code>message[i % len(message)]</code> to repeat the characters 
 in <code>message</code> as <code>i</code> increases.</p>
+
+## #4 Blackjack
+<p>Blackjack, also known as 21, is a card game where players try to get as 
+close to 21 points as possible without going over. This program uses images 
+drawn with text characters, called _ASCII_ art. American Standard Code for 
+Information Interchange (ASCII) is a mapping of text characters to numeric 
+codes that computers used before Unicode replaced it. The playing cards in 
+this program are an example of ASCII art:</p>
+&nbsp___&nbsp&nbsp&nbsp&nbsp___
+<br>|A&nbsp&nbsp&nbsp&nbsp|&nbsp&nbsp|10&nbsp&nbsp|</br>
+|&nbsp&nbsp♣&nbsp&nbsp|&nbsp&nbsp|&nbsp&nbsp♦&nbsp&nbsp|
+<br>|__A|&nbsp&nbsp|_10|</br>
+<p>You can find other rules and the history of this card game 
+at <a>https://en.wikipedia.org/wiki/Blackjack</a>.</p>
+
+### How It Works
+<p>The card suit symbols don’t exist on your keyboard, which is why we call 
+the <code>chr()</code> function to create them. The integer passed to 
+<code>chr()</code> is called a Unicode code point, a unique number that 
+identifies a character according to the Unicode standard. Unicode is often 
+misunderstood. However, Ned Batchelder’s 2012 PyCon US talk &quot;Pragmatic 
+Unicode, or How Do I Stop the Pain?&quot; is an excellent introduction to 
+Unicode, and you can find it at <a>https://youtu.be/sgHbC6udIqc/</a>. 
+Appendix B gives a full list of Unicode characters you can use in your Python 
+programs.</p>
