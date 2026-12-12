@@ -97,3 +97,43 @@ Unicode, or How Do I Stop the Pain?&quot; is an excellent introduction to
 Unicode, and you can find it at <a>https://youtu.be/sgHbC6udIqc/</a>. 
 Appendix B gives a full list of Unicode characters you can use in your Python 
 programs.</p>
+
+## #5 Bouncing DVD Logo
+<p>If you are of a certain age, you’ll remember those ancient technological 
+devices called DVD players. When not playing DVDs, they would display a 
+diagonally traveling DVD logo that bounced off the edges of the screen. 
+This program simulates this colorful DVD logo by making it change direction 
+each time it hits an edge. We’ll also keep track of how many times a logo hits 
+a corner of the screen. This creates an interesting visual animation to look 
+at, especially for the magical moment when a logo lines up perfectly with a 
+corner.</p>
+
+<p>You can’t run this program from your integrated development environment 
+(IDE) or editor because it uses the <code>bext</code> module. Therefore, 
+it must be run from the Command Prompt or Terminal in order to display 
+correctly. You can find more information about the <code>bext</code> module 
+at <a>https://pypi.org/project/bext/</a>.</p>
+
+### How It Works
+<p>You may remember Cartesian coordinates from your math class in school. In 
+programming, the x-coordinate represents an object’s horizontal position 
+and the y-coordinate represents its vertical position, just like in 
+mathematics. However, unlike in mathematics, the origin point (0, 0) is in the 
+upper-left corner of the screen, and the y-coordinate increases as you go down.
+The x-coordinate increases as the object moves right, just like in mathematics.
+<a href="display">Figure 5-2</a> shows the coordinate system for your 
+screen.</p>
+<img src="https://inventwithpython.com/bigbookpython/images/000023.png" alt="">
+<figcaption><p><a id="display">Figure 5-2</a>:The origin point (0, 0) is in 
+the upper left of the screen, while the x- and y-coordinates increase going 
+right and down, respectively.</p></figcaption>
+
+<p>The <code>bext</code> module’s <code>goto()</code> function works the 
+same way: calling <code>bext.goto(0,0)</code> places the text cursor at the 
+top left of the terminal window. We represent each bouncing DVD logo using 
+a Python dictionary with the keys <code>'color'</code>, 
+<code>'direction'</code>,<code>'x'</code>, and <code>'y'</code>. The values 
+for the <code>'x'</code> and <code>'y'</code> are integers representing the 
+logo’s position in the window. Since these values get passed to <code>bext.
+goto()</code>, increasing them will move the logo right and down, while 
+decreasing them will move the logo left and up.</p>
