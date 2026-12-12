@@ -158,3 +158,21 @@ letters, numeric digits, and punctuation marks, each of which gets assigned
 a unique integer. In the case of the Caesar cipher program, the symbols are 
 all letters, and their integers are their position in the 
 <code>SYMBOLS</code> string: <code>'ABCDEFGHIJKLMNOPQRSTUVWXYZ'</code>.</p>
+
+## #7 Caesar Hacker
+<p>This program can hack messages encrypted with the Caesar cipher from 
+Project 6, even if you don’t know the key. There are only 26 possible keys 
+for the Caesar cipher, so a computer can easily try all possible 
+decryptions and display the results to the user. In cryptography, we call 
+this technique a <i>brute-force attack</i>. If you’d like to learn more about ciphers and code breaking, you can read my book <i>Cracking Codes with Python</i> (No Starch Press, 2018; <a>https://nostarch.com/crackingcodes/</a>).</p>
+
+### How It Works
+<p>Note that lines 20 to 36 in this program are nearly identical to lines 
+55 to 78 in the Caesar cipher program. The hacking program implements the 
+same decryption code, except that it does so in a <code>for</code> loop, 
+which runs the code for every possible key.</p>
+
+<p>Unfortunately, the hacking program isn’t sophisticated enough to 
+identify when it has found the correct key. It relies on a human to read 
+the output and identify which decryption produced the original English (or 
+whichever written language was encrypted). Chapter 11 of the book <i>Cracking Codes with Python</i> (No Starch Press, 2018) details how you can write Python code to detect English messages.</p>
