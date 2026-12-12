@@ -39,8 +39,8 @@ assure the user that the prgram hasn't frozen. Notice that some of the
 integers, like <code>10_000</code> on line 95 and <code>100_000</code> on 
 lines 93 and 103, have underscores. These underscores have no special 
 meaning, but Python allows them so that programmers can make integer values 
-easier to read. In other words, it's easier to read "one hundred thousand" 
-from <code>100_000</code> than from <code>100000</code>.</p>
+easier to read. In other words, it's easier to read &quot;one hundred 
+thousand&quot; from <code>100_000</code> than from <code>100000</code>.</p>
 
 ## #3 Bitmap Message
 <p>This program uses a multiline string as a <i>bitmap</i>, a 2D image with 
@@ -76,10 +76,10 @@ in <code>message</code> as <code>i</code> increases.</p>
 ## #4 Blackjack
 <p>Blackjack, also known as 21, is a card game where players try to get as 
 close to 21 points as possible without going over. This program uses images 
-drawn with text characters, called _ASCII_ art. American Standard Code for 
-Information Interchange (ASCII) is a mapping of text characters to numeric 
-codes that computers used before Unicode replaced it. The playing cards in 
-this program are an example of ASCII art:</p>
+drawn with text characters, called <i>ASCII</i> art. American Standard Code 
+for Information Interchange (ASCII) is a mapping of text characters to 
+numeric codes that computers used before Unicode replaced it. The playing 
+cards in this program are an example of ASCII art:</p>
 &nbsp___&nbsp&nbsp&nbsp&nbsp___
 <br>|A&nbsp&nbsp&nbsp&nbsp|&nbsp&nbsp|10&nbsp&nbsp|</br>
 |&nbsp&nbsp♣&nbsp&nbsp|&nbsp&nbsp|&nbsp&nbsp♦&nbsp&nbsp|
@@ -103,10 +103,9 @@ programs.</p>
 devices called DVD players. When not playing DVDs, they would display a 
 diagonally traveling DVD logo that bounced off the edges of the screen. 
 This program simulates this colorful DVD logo by making it change direction 
-each time it hits an edge. We’ll also keep track of how many times a logo hits 
-a corner of the screen. This creates an interesting visual animation to look 
-at, especially for the magical moment when a logo lines up perfectly with a 
-corner.</p>
+each time it hits an edge. We’ll also keep track of how many times a logo 
+hits a corner of the screen. This creates an interesting visual animation 
+to look at, especially for the magical moment when a logo lines up perfectly with a corner.</p>
 
 <p>You can’t run this program from your integrated development environment 
 (IDE) or editor because it uses the <code>bext</code> module. Therefore, 
@@ -115,14 +114,12 @@ correctly. You can find more information about the <code>bext</code> module
 at <a>https://pypi.org/project/bext/</a>.</p>
 
 ### How It Works
-<p>You may remember Cartesian coordinates from your math class in school. In 
-programming, the x-coordinate represents an object’s horizontal position 
-and the y-coordinate represents its vertical position, just like in 
-mathematics. However, unlike in mathematics, the origin point (0, 0) is in the 
-upper-left corner of the screen, and the y-coordinate increases as you go down.
-The x-coordinate increases as the object moves right, just like in mathematics.
-<a href="display">Figure 5-2</a> shows the coordinate system for your 
-screen.</p>
+<p>You may remember Cartesian coordinates from your math class in school. 
+In programming, the x-coordinate represents an object’s horizontal position and the y-coordinate represents its vertical position, just like in 
+mathematics. However, unlike in mathematics, the origin point (0, 0) is in 
+the upper-left corner of the screen, and the y-coordinate increases as you 
+go down. The x-coordinate increases as the object moves right, just like in 
+mathematics. <a href="display">Figure 5-2</a> shows the coordinate system for your screen.</p>
 <img src="https://inventwithpython.com/bigbookpython/images/000023.png" alt="">
 <figcaption><p><a id="display">Figure 5-2</a>:The origin point (0, 0) is in 
 the upper left of the screen, while the x- and y-coordinates increase going 
@@ -134,6 +131,30 @@ top left of the terminal window. We represent each bouncing DVD logo using
 a Python dictionary with the keys <code>'color'</code>, 
 <code>'direction'</code>,<code>'x'</code>, and <code>'y'</code>. The values 
 for the <code>'x'</code> and <code>'y'</code> are integers representing the 
-logo’s position in the window. Since these values get passed to <code>bext.
-goto()</code>, increasing them will move the logo right and down, while 
+logo’s position in the window. Since these values get passed to <code>bext.goto()</code>, increasing them will move the logo right and down, while 
 decreasing them will move the logo left and up.</p>
+
+## #6 Caesar Cipher
+<p>The Caesar cipher is an ancient encryption algorithm used by Julius 
+Caesar. It encrypts letters by shifting them over by a certain number of 
+places in the alphabet. We call the length of shift the <i>key</i>. For 
+example, if the key is 3, then <i>A</i> becomes <i>D</i>, <i>B</i> becomes 
+<i>E</i>, <i>C</i> becomes <i>F</i>, and so on. To decrypt the message, you must shift the encrypted letters in the opposite direction. This program lets the user encrypt and decrypt messages according to this algorithm.</p>
+
+<p>In modern times, the Caesar cipher isn’t very sophisticated, but that 
+makes it ideal for beginners. The program in Project 7, &quot;Caesar Hacker,
+&quot; can brute-force through all 26 possible keys to decrypt messages, 
+even if you don’t know the original key. Also, if you encrypt the message 
+with the key 13, the Caesar cipher becomes identical to Project 61, &quot;ROT 13 Cipher.&quot; Learn more about the Caesar cipher at <a>https://en.wikipedia.org/wiki/Caesar_cipher</a>. If you’d like to learn about ciphers 
+and code breaking in general, you can read my book <i>Cracking Codes with 
+Python</i> (No Starch Press, 2018; <a>https://nostarch.com/crackingcodes/</a>).</p>
+
+### How It Works
+<p>Like most cipher programs, the Caesar cipher works by translating 
+characters into numbers, performing some math operations on those numbers, 
+and translating the numbers back into text characters. In the context of 
+ciphers, we call these text characters <i>symbols</i>. Symbols can include 
+letters, numeric digits, and punctuation marks, each of which gets assigned 
+a unique integer. In the case of the Caesar cipher program, the symbols are 
+all letters, and their integers are their position in the 
+<code>SYMBOLS</code> string: <code>'ABCDEFGHIJKLMNOPQRSTUVWXYZ'</code>.</p>
