@@ -294,3 +294,12 @@ incorrect, but the program replaces the curly braces with the string
 <code>'RED '</code> (with a space at the end) or <code>'GOLD'</code>. The four 
 characters in these strings will cause the rest of the box’s vertical lines 
 to line up with the rest of the ASCII-art image.</p>
+
+#### To Do
+<ul>
+<li>Change the ASCII art for the boxes and carrots to something more 
+ornate.</li>
+<li>Add a "would you like to play again?" feature that lets the players 
+play again while keeping score.</li>
+<li>Add a third player that the second player must bluff to.</li>
+</ul>
