@@ -334,3 +334,31 @@ computer-controlled gamblers with their own purses to play against.</li>
 <li>Allow the player to bet on a specific number to get a bonus to their 
 wager.</li>
 </ul>
+
+## #11 Clickbait Headline Generator
+<p>Our website needs to trick people into looking at advertisements! But 
+coming up with creative, original content is too hard. Luckily, with the 
+clickbait headline generator, we can make a computer come up with millions 
+of outrageous fake headlines. They’re all low quality, but readers don’t 
+seem to mind. This program generates as many headlines as you need from a 
+Mad Libs–style template.</p>
+
+<p>There’s a lot of text in this program for the headline templates, but the 
+code itself is straightforward and suitable for beginners.</p>
+
+### How It Works
+<p>This program has several functions for generating different kinds of 
+clickbait headlines. Each of them gets random words from 
+<code>STATES</code>, <code>NOUNS</code>,<code>PLACES</code>, 
+<code>WHEN</code>, and other lists. The functions then insert these words 
+into a template string with the <code>format()</code> string method before 
+returning this string. This is like a “Mad Libs” activity book, except the 
+computer fills in the blanks, allowing the program to generate thousands of 
+clickbait headlines in seconds.</p>
+
+#### To Do
+<ul>
+<li>Add additional types of clickbait headlines.</li>
+<li>Add new categories of words, beyond <code>NOUNS</code>, 
+<code>STATES</code>, and so on.</li>
+</ul>
