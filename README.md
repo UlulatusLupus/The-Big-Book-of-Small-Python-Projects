@@ -4,11 +4,11 @@
 
 ## #1 Bagels
 <p>In Bagels, a detective logic game, you must guess a secret three-digit 
-number based on clues. The game offers one of the following hints in response 
-to your guess: &quot;Pico&quot; when your guess has a correct digit in the 
-wrong place, &quot;Fermi&quot; when your guess has a correct digit in the 
-correct place, and &quot;Bagels&quot; if your guess has no correct digits. 
-You have 10 tries to guess the secret number.</p>
+number based on clues. The game offers one of the following hints in 
+response to your guess: "Pico" when your guess has a correct digit in the 
+wrong place, "Fermi" when your guess has a correct digit in the correct 
+place, and "Bagels" if your guess has no correct digits. You have 10 tries 
+to guess the secret number.</p>
 
 ### How It Works
 <p>Keep in mind that this program uses not integer values but rather string 
@@ -18,6 +18,17 @@ performing string comparisons with the secret number, not math operations.
 Remember that <code>'0'</code> can be a leading digit: the string 
 <code>'026'</code> is different from <code>'26'</code>, but the integer 
 <code>026</code> is the same as <code>26</code>.</p>
+
+#### To Do
+<ul>
+<li>Change the number of digits for the secret number by changing 
+<code>NUM_DIGITS</code>.</li>
+<li>Change the number of guesses the player gets by changing 
+<code>MAX_GUESSES</code>.
+</li>
+<li>Try to create a version with letters as well as digits in the secret 
+number.</li>
+</ul>
 
 ## #2 Birthday Paradox
 <p>The Birthday Paradox, also called the Birthday Problem, is the 
@@ -35,12 +46,22 @@ wikipedia.org/wiki/Birthday_problem</a>.</p>
 ### How It Works
 <p>Running 100,000 simulations can take a while, which is why lines 95 and 
 96 report that another 10,000 simulations have finished. This feedback can 
+assure the user that the program hasn’t frozen. Notice that some of the 
+integers, like <code>10_000</code> on line 95 and <code>100_000</code> on 
+lines 93 and 103, have underscores. These underscores have no special 
+meaning, but Python allows them so that programmers can make integer values 
+easier to read. In other words, it’s easier to read “one hundred thousand” 
+from <code>100_000</code> than from <code>100000</code>.</p>
+
+### How It Works
+<p>Running 100,000 simulations can take a while, which is why lines 95 and 
+96 report that another 10,000 simulations have finished. This feedback can 
 assure the user that the prgram hasn't frozen. Notice that some of the 
 integers, like <code>10_000</code> on line 95 and <code>100_000</code> on 
 lines 93 and 103, have underscores. These underscores have no special 
 meaning, but Python allows them so that programmers can make integer values 
-easier to read. In other words, it's easier to read &quot;one hundred 
-thousand&quot; from <code>100_000</code> than from <code>100000</code>.</p>
+easier to read. In other words, it's easier to read "one hundred thousand" 
+from <code>100_000</code> than from <code>100000</code>.</p>
 
 ## #3 Bitmap Message
 <p>This program uses a multiline string as a <i>bitmap</i>, a 2D image with 
@@ -76,10 +97,10 @@ in <code>message</code> as <code>i</code> increases.</p>
 ## #4 Blackjack
 <p>Blackjack, also known as 21, is a card game where players try to get as 
 close to 21 points as possible without going over. This program uses images 
-drawn with text characters, called <i>ASCII</i> art. American Standard Code 
-for Information Interchange (ASCII) is a mapping of text characters to 
-numeric codes that computers used before Unicode replaced it. The playing 
-cards in this program are an example of ASCII art:</p>
+drawn with text characters, called _ASCII_ art. American Standard Code for 
+Information Interchange (ASCII) is a mapping of text characters to numeric 
+codes that computers used before Unicode replaced it. The playing cards in 
+this program are an example of ASCII art:</p>
 &nbsp___&nbsp&nbsp&nbsp&nbsp___
 <br>|A&nbsp&nbsp&nbsp&nbsp|&nbsp&nbsp|10&nbsp&nbsp|</br>
 |&nbsp&nbsp♣&nbsp&nbsp|&nbsp&nbsp|&nbsp&nbsp♦&nbsp&nbsp|
@@ -98,15 +119,28 @@ Unicode, and you can find it at <a>https://youtu.be/sgHbC6udIqc/</a>.
 Appendix B gives a full list of Unicode characters you can use in your Python 
 programs.</p>
 
+#### To Do
+<p>After entering the source code and running it a few times, try making 
+experimental changes to it. Blackjack has several custom rules that you 
+could implement.</p>
+<ul>
+<li>If the first two cards have the same value, a player can split them 
+into two hands and wager on them separately.</li>
+<li>If the player receives a “blackjack” (the ace of spades and a black 
+jack) for their first two cards, the player wins a ten-to-one payout.</li>
+</ul>
+<p>You can find out more about the game from <a>https://en.wikipedia.
+org/wiki/Blackjack</a>.</p>
+
 ## #5 Bouncing DVD Logo
 <p>If you are of a certain age, you’ll remember those ancient technological 
 devices called DVD players. When not playing DVDs, they would display a 
 diagonally traveling DVD logo that bounced off the edges of the screen. 
 This program simulates this colorful DVD logo by making it change direction 
-each time it hits an edge. We’ll also keep track of how many times a logo 
-hits a corner of the screen. This creates an interesting visual animation 
-to look at, especially for the magical moment when a logo lines up 
-perfectly with a corner.</p>
+each time it hits an edge. We’ll also keep track of how many times a logo hits 
+a corner of the screen. This creates an interesting visual animation to look 
+at, especially for the magical moment when a logo lines up perfectly with a 
+corner.</p>
 
 <p>You can’t run this program from your integrated development environment 
 (IDE) or editor because it uses the <code>bext</code> module. Therefore, 
@@ -115,14 +149,15 @@ correctly. You can find more information about the <code>bext</code> module
 at <a>https://pypi.org/project/bext/</a>.</p>
 
 ### How It Works
-<p>You may remember Cartesian coordinates from your math class in school. 
-In programming, the x-coordinate represents an object’s horizontal position 
+<p>You may remember Cartesian coordinates from your math class in school. In 
+programming, the x-coordinate represents an object’s horizontal position 
 and the y-coordinate represents its vertical position, just like in 
-mathematics. However, unlike in mathematics, the origin point (0, 0) is in 
-the upper-left corner of the screen, and the y-coordinate increases as you 
-go down. The x-coordinate increases as the object moves right, just like in 
+mathematics. However, unlike in mathematics, the origin point (0, 0) is in the 
+upper-left corner of the screen, and the y-coordinate increases as you go 
+down. The x-coordinate increases as the object moves right, just like in 
 mathematics. <a href="display">Figure 5-2</a> shows the coordinate system 
-for your screen.</p><img src="https://inventwithpython.com/bigbookpython/images/000023.png" alt="">
+for your screen.</p>
+<img src="https://inventwithpython.com/bigbookpython/images/000023.png" alt="">
 <figcaption><p><a id="display">Figure 5-2</a>:The origin point (0, 0) is in 
 the upper left of the screen, while the x- and y-coordinates increase going 
 right and down, respectively.</p></figcaption>
@@ -137,25 +172,32 @@ logo’s position in the window. Since these values get passed to <code>bext.
 goto()</code>, increasing them will move the logo right and down, while 
 decreasing them will move the logo left and up.</p>
 
+#### To Do
+<ul>
+<li>Change <code>NUMBER_OF_LOGOS</code> to increase the number of bouncing 
+logos on the screen</li>
+<li>Change <code>PAUSE_AMOUNT</code> to speed up or slow down the logos.</li>
+</ul>
+
 ## #6 Caesar Cipher
 <p>The Caesar cipher is an ancient encryption algorithm used by Julius 
 Caesar. It encrypts letters by shifting them over by a certain number of 
 places in the alphabet. We call the length of shift the <i>key</i>. For 
 example, if the key is 3, then <i>A</i> becomes <i>D</i>, <i>B</i> becomes 
 <i>E</i>, <i>C</i> becomes <i>F</i>, and so on. To decrypt the message, you 
-must shift the encrypted letters in the opposite direction. This program lets 
-the user encrypt and decrypt messages according to this algorithm.</p>
+must shift the encrypted letters in the opposite direction. This program 
+lets the user encrypt and decrypt messages according to this algorithm.</p>
 
 <p>In modern times, the Caesar cipher isn’t very sophisticated, but that 
-makes it ideal for beginners. The program in Project 7, &quot;Caesar Hacker,
-&quot; can brute-force through all 26 possible keys to decrypt messages, 
+makes it ideal for beginners. The program in Project 7, "Caesar Hacker" 
+can brute-force through all 26 possible keys to decrypt messages, 
 even if you don’t know the original key. Also, if you encrypt the message 
-with the key 13, the Caesar cipher becomes identical to Project 61, &quot;ROT 13 
-Cipher.&quot; Learn more about the Caesar cipher at 
-<a>https://en.wikipedia.org/wiki/Caesar_cipher</a>. If you’d like to learn 
-about ciphers and code breaking in general, you can read my book 
-<i>Cracking Codes with Python</i> (No Starch Press, 2018; 
-<a>https://nostarch.com/crackingcodes/</a>).</p>
+with the key 13, the Caesar cipher becomes identical to Project 61, "ROT 13 
+Cipher".; Learn more about the Caesar cipher at <a>https://en.wikipedia.
+org/wiki/Caesar_cipher</a>. If you’d like to learn about ciphers and code 
+breaking in general, you can read my book <i>Cracking Codes with  
+Python</i> (No Starch Press, 2018; <a>https://nostarch.com/crackingcodes/</a>).
+</p>
 
 ### How It Works
 <p>Like most cipher programs, the Caesar cipher works by translating 
@@ -167,15 +209,21 @@ a unique integer. In the case of the Caesar cipher program, the symbols are
 all letters, and their integers are their position in the 
 <code>SYMBOLS</code> string: <code>'ABCDEFGHIJKLMNOPQRSTUVWXYZ'</code>.</p>
 
+#### To Do
+<ul>
+<li>You can expand the encryptable symbols by adding characters to the 
+<code>SYMBOLS</code> string.</li>
+</ul>
+
 ## #7 Caesar Hacker
 <p>This program can hack messages encrypted with the Caesar cipher from 
 Project 6, even if you don’t know the key. There are only 26 possible keys 
 for the Caesar cipher, so a computer can easily try all possible 
 decryptions and display the results to the user. In cryptography, we call 
-this technique a <i>brute-force attack</i>. If you’d like to learn more about 
-ciphers and code breaking, you can read my book <i>Cracking Codes with 
-Python</i> (No Starch Press, 2018; <a>https://nostarch.com/crackingcodes/</a>).
-</p>
+this technique a <i>brute-force attack</i>. If you’d like to learn more 
+about ciphers and code breaking, you can read my book <i>Cracking Codes 
+with Python</i> (No Starch Press, 2018; <a>https://nostarch.
+com/crackingcodes/</a>).</p>
 
 ### How It Works
 <p>Note that lines 20 to 36 in this program are nearly identical to lines 
@@ -186,9 +234,9 @@ which runs the code for every possible key.</p>
 <p>Unfortunately, the hacking program isn’t sophisticated enough to 
 identify when it has found the correct key. It relies on a human to read 
 the output and identify which decryption produced the original English (or 
-whichever written language was encrypted). Chapter 11 of the book <i>Cracking 
-Codes with Python</i> (No Starch Press, 2018) details how you can write Python 
-code to detect English messages.</p>
+whichever written language was encrypted). Chapter 11 of the book 
+<i>Cracking Codes with Python</i> (No Starch Press, 2018) details how you 
+can write Python code to detect English messages.</p>
 
 ## #8 Calendar Maker
 <p>This program generates printable text files of monthly calendars for the 
