@@ -37,3 +37,13 @@ types of experiments, in which we conduct multiple random trials to
 understand the likely outcomes, Monte Carlo experiments.</p>
 <p>You can find out more about the Birthday Paradox at <a>https://en.
 wikipedia.org/wiki/Birthday_problem</a>.</p>
+
+### How It Works
+<p>Running 100,000 simulations can take a while, which is why lines 95 and 
+96 report that another 10,000 simulations have finished. This feedback can 
+assure the user that the program hasn’t frozen. Notice that some of the 
+integers, like <code>10_000</code> on line 95 and <code>100_000</code> on lines 93 
+and 103, have underscores. These underscores have no special meaning, but 
+Python allows them so that programmers can make integer values easier to 
+read. In other words, it’s easier to read “one hundred thousand” from 
+<code>100_000</code> than from <code>100000</code>.</p>
