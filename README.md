@@ -14,3 +14,23 @@ Remember that <code>'0'</code> can be a leading digit: the string
 <code>'026'</code> is different from <code>'26'</code>, but the integer 
 <code>026</code> is the same as <code>26</code>.</p>
 
+
+### How It Works
+<p>Keep in mind that this program uses not integer values but rather string 
+values that contain numeric digits. For example, <code>'426'</code> is a 
+different value that <code>426</code>. We need to do this because we are 
+performing string comparisons with the secret number, not math operations. 
+Remember that <code>'0'</code> can be a leading digit: the string 
+<code>'026'</code> is different from <code>'26'</code>, but the integer 
+<code>026</code> is the same as <code>26</code>.</p>
+
+#### To Do
+<ul>
+<li>Change the number of digits for the secret number by changing 
+<code>NUM_DIGITS</code>.</li>
+<li>Change the number of guesses the player gets by changing 
+<code>MAX_GUESSES</code>.
+</li>
+<li>Try to create a version with letters as well as digits in the secret 
+number.</li>
+</ul>
