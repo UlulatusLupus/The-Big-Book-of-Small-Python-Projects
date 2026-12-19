@@ -216,3 +216,33 @@ modules by reading Chapter 17 of <i>Automate the Boring Stuff with Python</i> at
     <li>Add text inside some of the boxes for reoccuring events.</li>
     <li>Print a "mini" calendar that has dates without boxes.</li>
 </ul>
+
+## Carrot in a Box
+<p>This is a simple and silly bluffing game for two human players. Each 
+player has a box. One box has a carrot in it, and each player wants to have 
+the carrot. The first player looks in their box and then tells the second 
+player they either do or don’t have the carrot. The second player gets to 
+decide whether to swap boxes or not.</p>
+
+<p>The ASCII art in the code makes typing this program take a while (though 
+copying and pasting the ASCII art can speed up the task), but this project 
+is good for beginners because it is straightforward, with minimal looping 
+and no defined functions.</p>
+
+### How It Works
+<p>This program relies on the second player closing their eyes so they 
+don’t see the contents of the first player’s box. In order to keep the 
+second player from seeing the box contents after this step, we need to find 
+a way to clear the screen. Line 83 does this with <code>print('\n' * 
+100)</code>. This prints 100 newline characters, causing the previously 
+printed content to scroll up and out of view. This keeps the second player 
+from accidentally seeing what was only intended for the first player. While 
+the second player could always scroll up to see this text, it’d be obvious 
+to the first player, who’s sitting right next to them, that they had done 
+so.</p>
+
+<p>On lines 114, 130, and 142, the spacing of the vertical lines may look 
+incorrect, but the program replaces the curly braces with the string 
+<code>'RED '</code> (with a space at the end) or <code>'GOLD'</code>. The four 
+characters in these strings will cause the rest of the box’s vertical lines 
+to line up with the rest of the ASCII-art image.</p>
