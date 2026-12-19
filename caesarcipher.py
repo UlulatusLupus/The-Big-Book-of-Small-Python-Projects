@@ -11,7 +11,7 @@ except ImportError:
     pass  # If pyperclip is not installed, do nothing. It's big deal.
 
 # Every possible symbol that can be encrypted/decrypted:
-# (!) You can add number and punctuation marks to encrypt those
+# TODO You can add number and punctuation marks to encrypt those
 # symbols as well.
 SYMBOLS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
 
