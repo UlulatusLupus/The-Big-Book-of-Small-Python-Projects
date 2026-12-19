@@ -5,3 +5,12 @@
 ## #1 Bagels
 <p>In Bagels, a detective logic game, you must guess a secret three-digit number based on clues. The game offers one of the following hints in response to your guess: "Pico" when your guess has a correct digit in the wrong place, "Fermi" when your guess has a correct digit in the correct place, and "Bagels" if your guess has no correct digits. You have 10 tries to guess the secret number.</p>
 
+### How It Works
+<p>Keep in mind that this program uses not integer values but rather string 
+values that contain numeric digits. For example, <code>'426'</code> is a 
+different value that <code>426</code>. We need to do this because we are 
+performing string comparisons with the secret number, not math operations. 
+Remember that <code>'0'</code> can be a leading digit: the string 
+<code>'026'</code> is different from <code>'26'</code>, but the integer 
+<code>026</code> is the same as <code>26</code>.</p>
+
