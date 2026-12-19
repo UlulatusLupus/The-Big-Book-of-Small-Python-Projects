@@ -105,7 +105,8 @@ diagonally traveling DVD logo that bounced off the edges of the screen.
 This program simulates this colorful DVD logo by making it change direction 
 each time it hits an edge. We’ll also keep track of how many times a logo 
 hits a corner of the screen. This creates an interesting visual animation 
-to look at, especially for the magical moment when a logo lines up perfectly with a corner.</p>
+to look at, especially for the magical moment when a logo lines up 
+perfectly with a corner.</p>
 
 <p>You can’t run this program from your integrated development environment 
 (IDE) or editor because it uses the <code>bext</code> module. Therefore, 
@@ -115,12 +116,13 @@ at <a>https://pypi.org/project/bext/</a>.</p>
 
 ### How It Works
 <p>You may remember Cartesian coordinates from your math class in school. 
-In programming, the x-coordinate represents an object’s horizontal position and the y-coordinate represents its vertical position, just like in 
+In programming, the x-coordinate represents an object’s horizontal position 
+and the y-coordinate represents its vertical position, just like in 
 mathematics. However, unlike in mathematics, the origin point (0, 0) is in 
 the upper-left corner of the screen, and the y-coordinate increases as you 
 go down. The x-coordinate increases as the object moves right, just like in 
-mathematics. <a href="display">Figure 5-2</a> shows the coordinate system for your screen.</p>
-<img src="https://inventwithpython.com/bigbookpython/images/000023.png" alt="">
+mathematics. <a href="display">Figure 5-2</a> shows the coordinate system 
+for your screen.</p><img src="https://inventwithpython.com/bigbookpython/images/000023.png" alt="">
 <figcaption><p><a id="display">Figure 5-2</a>:The origin point (0, 0) is in 
 the upper left of the screen, while the x- and y-coordinates increase going 
 right and down, respectively.</p></figcaption>
@@ -131,7 +133,8 @@ top left of the terminal window. We represent each bouncing DVD logo using
 a Python dictionary with the keys <code>'color'</code>, 
 <code>'direction'</code>,<code>'x'</code>, and <code>'y'</code>. The values 
 for the <code>'x'</code> and <code>'y'</code> are integers representing the 
-logo’s position in the window. Since these values get passed to <code>bext.goto()</code>, increasing them will move the logo right and down, while 
+logo’s position in the window. Since these values get passed to <code>bext.
+goto()</code>, increasing them will move the logo right and down, while 
 decreasing them will move the logo left and up.</p>
 
 ## #6 Caesar Cipher
@@ -139,15 +142,20 @@ decreasing them will move the logo left and up.</p>
 Caesar. It encrypts letters by shifting them over by a certain number of 
 places in the alphabet. We call the length of shift the <i>key</i>. For 
 example, if the key is 3, then <i>A</i> becomes <i>D</i>, <i>B</i> becomes 
-<i>E</i>, <i>C</i> becomes <i>F</i>, and so on. To decrypt the message, you must shift the encrypted letters in the opposite direction. This program lets the user encrypt and decrypt messages according to this algorithm.</p>
+<i>E</i>, <i>C</i> becomes <i>F</i>, and so on. To decrypt the message, you 
+must shift the encrypted letters in the opposite direction. This program lets 
+the user encrypt and decrypt messages according to this algorithm.</p>
 
 <p>In modern times, the Caesar cipher isn’t very sophisticated, but that 
 makes it ideal for beginners. The program in Project 7, &quot;Caesar Hacker,
 &quot; can brute-force through all 26 possible keys to decrypt messages, 
 even if you don’t know the original key. Also, if you encrypt the message 
-with the key 13, the Caesar cipher becomes identical to Project 61, &quot;ROT 13 Cipher.&quot; Learn more about the Caesar cipher at <a>https://en.wikipedia.org/wiki/Caesar_cipher</a>. If you’d like to learn about ciphers 
-and code breaking in general, you can read my book <i>Cracking Codes with 
-Python</i> (No Starch Press, 2018; <a>https://nostarch.com/crackingcodes/</a>).</p>
+with the key 13, the Caesar cipher becomes identical to Project 61, &quot;ROT 13 
+Cipher.&quot; Learn more about the Caesar cipher at 
+<a>https://en.wikipedia.org/wiki/Caesar_cipher</a>. If you’d like to learn 
+about ciphers and code breaking in general, you can read my book 
+<i>Cracking Codes with Python</i> (No Starch Press, 2018; 
+<a>https://nostarch.com/crackingcodes/</a>).</p>
 
 ### How It Works
 <p>Like most cipher programs, the Caesar cipher works by translating 
@@ -164,7 +172,10 @@ all letters, and their integers are their position in the
 Project 6, even if you don’t know the key. There are only 26 possible keys 
 for the Caesar cipher, so a computer can easily try all possible 
 decryptions and display the results to the user. In cryptography, we call 
-this technique a <i>brute-force attack</i>. If you’d like to learn more about ciphers and code breaking, you can read my book <i>Cracking Codes with Python</i> (No Starch Press, 2018; <a>https://nostarch.com/crackingcodes/</a>).</p>
+this technique a <i>brute-force attack</i>. If you’d like to learn more about 
+ciphers and code breaking, you can read my book <i>Cracking Codes with 
+Python</i> (No Starch Press, 2018; <a>https://nostarch.com/crackingcodes/</a>).
+</p>
 
 ### How It Works
 <p>Note that lines 20 to 36 in this program are nearly identical to lines 
@@ -175,4 +186,33 @@ which runs the code for every possible key.</p>
 <p>Unfortunately, the hacking program isn’t sophisticated enough to 
 identify when it has found the correct key. It relies on a human to read 
 the output and identify which decryption produced the original English (or 
-whichever written language was encrypted). Chapter 11 of the book <i>Cracking Codes with Python</i> (No Starch Press, 2018) details how you can write Python code to detect English messages.</p>
+whichever written language was encrypted). Chapter 11 of the book <i>Cracking 
+Codes with Python</i> (No Starch Press, 2018) details how you can write Python 
+code to detect English messages.</p>
+
+## #8 Calendar Maker
+<p>This program generates printable text files of monthly calendars for the 
+month and year you enter. Dates and calendars are a tricky topic in 
+programming because there are so many different rules for determining the 
+number of days in a month, which years are leap years, and which day of the 
+week a particular date falls on. Fortunately, Python’s 
+<code>datetime</code> module handles these details for you. This program 
+focuses on generating the multiline string for the monthly calendar page.</p>
+
+### How It Works
+<p>Note that the <code>getCalendarFor()</code> function returns a giant 
+multiline string of the calendar for the given month and year. In this 
+function, the <code>calText</code> variable stores this string, which adds the 
+lines, spaces, and dates to it. To track the date, the <code>currentDate</code> 
+variable holds a <code>datetime.date()</code> object, which gets set to the 
+next or previous date by adding or subtracting <code>datetime.
+timedelta()</code> objects. You can learn about Python’s date and time 
+modules by reading Chapter 17 of <i>Automate the Boring Stuff with Python</i> at 
+<a>https://automatetheboringstuff.com/2e/chapter17/</a>.</p>
+
+#### To Do
+<ul>
+    <li>Add text inside some of the boxes for holidays.</li>
+    <li>Add text inside some of the boxes for reoccuring events.</li>
+    <li>Print a "mini" calendar that has dates without boxes.</li>
+</ul>
