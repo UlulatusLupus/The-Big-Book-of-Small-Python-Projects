@@ -22,9 +22,9 @@ WIDTH, HEIGHT = bext.size()
 # newline automatically, so reduce the width by one:
 WIDTH -= 1
 
-NUMBER_OF_LOGOS = 5  # (!) Try changing this to 1 or 100.
-PAUSE_AMOUNT = 0.2  # (!) Try changing this to 1.0 or 0.0.
-# (!) Try changing this list to fewer colors:
+NUMBER_OF_LOGOS = 5  # TODO Try changing this to 1 or 100.
+PAUSE_AMOUNT = 0.2  # TODO Try changing this to 1.0 or 0.0.
+# TODO Try changing this list to fewer colors:
 COLORS = ['red', 'green', 'yellow', 'blue', 'magenta', 'cyan', 'white']
 
 UP_RIGHT = 'ur'
@@ -59,7 +59,7 @@ def main():
         for logo in logos:  # Handle each logo in the logos list.
             # Erase the logo's current location:
             bext.goto(logo[X], logo[Y])
-            print('   ', end='')  # (!) Try commenting  this line out.
+            print('   ', end='')  # TODO Try commenting  this line out.
 
             originalDirection = logo[DIR]
 
