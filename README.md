@@ -14,16 +14,6 @@ Remember that <code>'0'</code> can be a leading digit: the string
 <code>'026'</code> is different from <code>'26'</code>, but the integer 
 <code>026</code> is the same as <code>26</code>.</p>
 
-
-### How It Works
-<p>Keep in mind that this program uses not integer values but rather string 
-values that contain numeric digits. For example, <code>'426'</code> is a 
-different value that <code>426</code>. We need to do this because we are 
-performing string comparisons with the secret number, not math operations. 
-Remember that <code>'0'</code> can be a leading digit: the string 
-<code>'026'</code> is different from <code>'26'</code>, but the integer 
-<code>026</code> is the same as <code>26</code>.</p>
-
 #### To Do
 <ul>
 <li>Change the number of digits for the secret number by changing 
