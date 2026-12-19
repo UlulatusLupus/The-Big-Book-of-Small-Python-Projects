@@ -303,3 +303,34 @@ ornate.</li>
 play again while keeping score.</li>
 <li>Add a third player that the second player must bluff to.</li>
 </ul>
+
+## #10 Cho-Han
+<p>Cho-han is a die game played in gambling houses of feudal Japan. Two 
+six-sided dice are rolled in a cup, and gamblers must guess if the sum is 
+even (cho) or odd (han). The house takes a small cut of all winnings. The 
+simple random number generation and basic math used to determine odd or 
+even sums make this project especially suitable for beginners. More 
+information about Cho-han can be found at <a>https://en.wikipedia.
+org/wiki/Cho-han</a>.</p>
+
+### How It Works
+<p>The <code>random.randint(1, 6)</code> call returns a random integer 
+between <code>1</code> and <code>6</code>, making it ideal for representing a 
+six-sided die roll. However, we also need to display the Japanese words for 
+the numbers one to six. Instead of having an <code>if</code> statement followed by 
+five <code>elif</code> statements, we have a dictionary, stored in 
+<code>JAPANESE_NUMBERS</code>, that maps the integers <code>1</code> to 
+<code>6</code> to strings of the Japanese words. This is how line 57’s 
+<code>JAPANESE_NUMBERS[dice1]</code> and <code>JAPANESE_NUMBERS
+[dice2]</code> can display the Japanese words for the dice results in just 
+one line of code.</p>
+
+#### To Do
+<ul>
+<li>Implement one of the variations of this game, described in the 
+Wikipedia article, where multiple players bet against each other. Add 
+computer-controlled gamblers with their own purses to play against.</li>
+<li>Add extra bonuses for certain rolls, such as 7 or snake eyes.</li>
+<li>Allow the player to bet on a specific number to get a bonus to their 
+wager.</li>
+</ul>
