@@ -265,7 +265,7 @@ modules by reading Chapter 17 of <i>Automate the Boring Stuff with Python</i> at
     <li>Print a "mini" calendar that has dates without boxes.</li>
 </ul>
 
-## Carrot in a Box
+## #9 Carrot in a Box
 <p>This is a simple and silly bluffing game for two human players. Each 
 player has a box. One box has a carrot in it, and each player wants to have 
 the carrot. The first player looks in their box and then tells the second 
