@@ -4,11 +4,11 @@
 
 ## #1 Bagels
 <p>In Bagels, a detective logic game, you must guess a secret three-digit 
-number based on clues. The game offers one of the following hints in response 
-to your guess: &quot;Pico&quot; when your guess has a correct digit in the 
-wrong place, &quot;Fermi&quot; when your guess has a correct digit in the 
-correct place, and &quot;Bagels&quot; if your guess has no correct digits. 
-You have 10 tries to guess the secret number.</p>
+number based on clues. The game offers one of the following hints in 
+response to your guess: "Pico" when your guess has a correct digit in the 
+wrong place, "Fermi" when your guess has a correct digit in the correct 
+place, and "Bagels" if your guess has no correct digits. You have 10 tries 
+to guess the secret number.</p>
 
 ### How It Works
 <p>Keep in mind that this program uses not integer values but rather string 
@@ -18,6 +18,17 @@ performing string comparisons with the secret number, not math operations.
 Remember that <code>'0'</code> can be a leading digit: the string 
 <code>'026'</code> is different from <code>'26'</code>, but the integer 
 <code>026</code> is the same as <code>26</code>.</p>
+
+#### To Do
+<ul>
+<li>Change the number of digits for the secret number by changing 
+<code>NUM_DIGITS</code>.</li>
+<li>Change the number of guesses the player gets by changing 
+<code>MAX_GUESSES</code>.
+</li>
+<li>Try to create a version with letters as well as digits in the secret 
+number.</li>
+</ul>
 
 ## #2 Birthday Paradox
 <p>The Birthday Paradox, also called the Birthday Problem, is the 
@@ -31,6 +42,16 @@ types of experiments, in which we conduct multiple random trials to
 understand the likely outcomes, Monte Carlo experiments.</p>
 <p>You can find out more about the Birthday Paradox at <a>https://en.
 wikipedia.org/wiki/Birthday_problem</a>.</p>
+
+### How It Works
+<p>Running 100,000 simulations can take a while, which is why lines 95 and 
+96 report that another 10,000 simulations have finished. This feedback can 
+assure the user that the program hasn’t frozen. Notice that some of the 
+integers, like <code>10_000</code> on line 95 and <code>100_000</code> on 
+lines 93 and 103, have underscores. These underscores have no special 
+meaning, but Python allows them so that programmers can make integer values 
+easier to read. In other words, it’s easier to read “one hundred thousand” 
+from <code>100_000</code> than from <code>100000</code>.</p>
 
 ### How It Works
 <p>Running 100,000 simulations can take a while, which is why lines 95 and 
@@ -97,3 +118,16 @@ Unicode, or How Do I Stop the Pain?&quot; is an excellent introduction to
 Unicode, and you can find it at <a>https://youtu.be/sgHbC6udIqc/</a>. 
 Appendix B gives a full list of Unicode characters you can use in your Python 
 programs.</p>
+
+#### To Do
+<p>After entering the source code and running it a few times, try making 
+experimental changes to it. Blackjack has several custom rules that you 
+could implement.</p>
+<ul>
+<li>If the first two cards have the same value, a player can split them 
+into two hands and wager on them separately.</li>
+<li>If the player receives a “blackjack” (the ace of spades and a black 
+jack) for their first two cards, the player wins a ten-to-one payout.</li>
+</ul>
+<p>You can find out more about the game from <a>https://en.wikipedia.
+org/wiki/Blackjack</a>.</p>
