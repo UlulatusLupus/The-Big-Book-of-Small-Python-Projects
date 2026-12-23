@@ -362,3 +362,27 @@ clickbait headlines in seconds.</p>
 <li>Add new categories of words, beyond <code>NOUNS</code>, 
 <code>STATES</code>, and so on.</li>
 </ul>
+
+## #12 Collatz Sequence
+<p>The Collatz sequence, also called the 3n + 1 problem, is the simplest 
+impossible math problem. (But don’t worry, the program itself is easy 
+enough for beginners.) From a starting number, <i>n</i>, follow three rules 
+to get the next number in the sequence:
+<ol>
+<li>If <i>n</i> is even, the next number <i>n</i> is <i>n</i> / 2.</li>
+<li>If <i>n</i> is odd, the next number <i>n</i> is <i>n</i> * 3 + 1.</li>
+<li>If <i>n</i> is 1, stop. Otherwise, repeat.</li>
+</ol>
+<p>It is generally thought, but so far not mathematically proven, that every 
+starting number eventually terminates at 1. More information about the 
+Collatz sequence can be found at <a>https://en.wikipedia.
+org/wiki/Collatz_conjecture</a>.</p>
+
+### How It Works
+<p>The <code>%</code> mod operator can help you determine if a number is 
+even or odd. Remember that this operator is a sort of “remainder” operator. 
+While 23 divided by 7 is 3-remainder-2, 23 mod 7 is simply 2. Even numbers 
+divided by 2 have no remainder, while odd numbers divided by 2 have a 
+remainder of 1. When <code>n</code> is even, the condition in <code>if n % 
+2 == 0:</code> on line 33 evaluates to <code>True</code>. When 
+<code>n</code> is odd, it evaluates to <code>False</code>.</p>
