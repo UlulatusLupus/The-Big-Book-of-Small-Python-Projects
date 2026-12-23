@@ -386,3 +386,45 @@ divided by 2 have no remainder, while odd numbers divided by 2 have a
 remainder of 1. When <code>n</code> is even, the condition in <code>if n % 
 2 == 0:</code> on line 33 evaluates to <code>True</code>. When 
 <code>n</code> is odd, it evaluates to <code>False</code>.</p>
+
+## #13 Conway's Game of Life
+<p>Conway’s Game of Life is a cellular automata simulation that follows 
+simple rules to create interesting patterns. It was invented by 
+mathematician John Conway in 1970 and popularized by Martin Gardner’s 
+“Mathematical Games” column in <i>Scientific American</i>. Today, it’s a 
+favorite among programmers and computer scientists, though it’s more an 
+interesting visualization than a true “game.” The two-dimensional board has 
+a grid of “cells,” each of which follows three simple rules:
+<ol>
+<li>Living cells with two or three neighbors stay alive in the next step of 
+the simulation.</li>
+<li>Dead cells with exactly three neighbors become alive in the next step of 
+the simulation.</li>
+<li>Any other cell dies or stays dead in the next step of the simulation.
+</li>
+</ol>
+<p>The living or dead state of the cells in the next step of the simulation 
+depends entirely on their current state. The cells don’t “remember” any 
+older states. There is a large body of research regarding the patterns that 
+these simple rules produce. Tragically, Professor Conway passed away of 
+complications from COVID-19 in April 2020. More information about Conway’s 
+Game of Life can be found at <a>https://en.wikipedia.
+org/wiki/Conway%27s_Game_of_Life</a>, and more information about Martin 
+Gardner at <a>https://en.wikipedia.org/wiki/Martin_Gardner</a>.</p>
+
+### How It Works
+<p>The state of the cells is stored in dictionaries in the 
+<code>cells</code> and <code>nextCells</code> variables. Both dictionaries 
+have <code>(x, y)</code> tuples for keys (where <code>x</code> and 
+<code>y</code> are integers), <code>'O'</code> for living cells, and 
+<code>' '</code> for dead cells. Lines 40 to 44 are set up to print a 
+representation of these dictionaries onto the screen. The <code>cells</code> 
+variable’s dictionary represents the current state of the cells, while 
+<code>nextCells</code> stores the dictionary for the cells in the next step 
+in the simulation.</p>
+
+#### To Do
+<ul>
+<li>Adjust the percentage of cells that start as living, instead of always using 50 percent.</li>
+<li>Add the ability to read in the initial state from a text file, so the user can edit the starting cell states manually.</li>
+</ul>
