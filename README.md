@@ -428,3 +428,34 @@ in the simulation.</p>
 <li>Adjust the percentage of cells that start as living, instead of always using 50 percent.</li>
 <li>Add the ability to read in the initial state from a text file, so the user can edit the starting cell states manually.</li>
 </ul>
+
+## #64 Seven-Segment Display Module
+<p>A seven-segment display is a type of LCD component used to display numbers in pocket calculators, microwave ovens, and other small electronic devices. Through different combinations of seven line-shaped segments in an LCD, a seven-segment display can represent the digits 0 through 9. They look like this:</p>
+<code>
+   __         __    __          __    __   __    __    __
+  |  |    |   __|   __|  |__|  |__   |__     |  |__|  |__|
+  |__|    |  |__    __|     |   __|  |__|    |  |__|   __|
+</code>
+<p>The benefit of this program is that other programs can import it as a 
+module. Project 14, “Countdown,” and Project 19, “Digital Clock,” import 
+the sevseg.py file so they can use its <code>getSevSegStr()</code> function.
+You can find more information about seven-segment displays and other 
+variations at <a>https://en.wikipedia.org/wiki/Seven-segment_display</a>.</p>
+
+### How It Works
+<p>The <code>getSevSegStr()</code> function first creates a list of three 
+strings. The strings represent the top, middle, and bottom row of the 
+numeric digits. Lines 27 to 75 have a long list of <code>if-elif</code> 
+statements for each digit (and the decimal point and minus sign) that 
+concatenates the rows of each digit to these strings. These three strings 
+are joined together with newlines on line 84 so that the function returns a single multiline string suitable to pass to <code>print()</code>.</p>
+
+#### To Do
+<ul>
+<li>Create new fonts for numbers, such as using five rows and the block 
+character string returned by <code>chr(9608)</code>.</li>
+<li>Look at the Wikipedia article for seven-segment displays to find out 
+how to display letters and then add those to <i>sevseg.py</i>.</li>
+<li>Learn about sixteen-segment displays from <a>https://en.wikipedia.
+org/wiki/Sixteen-segment_display</a> and create a <i>sixteenseg.py</i> module to generate numbers in that style.</li>
+</ul>
