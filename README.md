@@ -429,6 +429,29 @@ in the simulation.</p>
 <li>Add the ability to read in the initial state from a text file, so the user can edit the starting cell states manually.</li>
 </ul>
 
+## #14 Countdown
+<p>This program displays a digital timer that counts down to zero. Rather 
+than render numeric characters directly, the <i>sevseg.py</i> module from 
+Project 64, “Seven-Segment Display Module,” generates the drawings for each 
+digit. You must create this file before the Countdown program can work. 
+Then, set the countdown timer to any number of seconds, minutes, and hours 
+you like. This program is similar to Project 19, “Digital Clock.”</p>
+
+### How It Works
+<p>After running <code>import sevseg</code>, you can call the <code>sevseg.
+getSevSegStr()</code> function to get a multiline string of the seven 
+segment digits. However, the Countdown program needs to display a colon 
+made out of asterisks in between the hours, minutes, and seconds. This 
+requires splitting up the three lines of the multiline strings for these 
+digits into three separate strings with the <code>splitlines()</code> 
+method.</p>
+
+#### To Do
+<ul>
+<li>Prompt the user to enter the starting countdown time.</li>
+<li>Let the user enter a message to display at the end of the countdown.</li>
+</ul>
+
 ## #64 Seven-Segment Display Module
 <p>A seven-segment display is a type of LCD component used to display numbers in pocket calculators, microwave ovens, and other small electronic devices. Through different combinations of seven line-shaped segments in an LCD, a seven-segment display can represent the digits 0 through 9. They look like this:</p>
 <code>
