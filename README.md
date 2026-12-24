@@ -471,6 +471,29 @@ tracked by the <code>gapWidth</code> variable. The number of hashtag
 characters on the right side is calculated from <code>WIDTH - gapWidth - 
 leftWidth</code>. This ensures that each line is always the same width.</p>
 
+## #16 Diamonds
+<p>This program features a small algorithm for drawing ASCII-art diamonds 
+of various sizes. It contains functions for drawing either an outline or 
+filled-in-style diamond of the size you dictate. These functions are good 
+practice for a beginner; try to understand the pattern behind the diamond 
+drawings as they increase in size.</p>
+
+### How It Works
+<p>A helpful approach to creating this program yourself is to “draw” 
+diamonds of several sizes in your editor first and then figure out the 
+pattern they follow as the diamond gets bigger. This technique will help 
+you realize that each row of an outline diamond has four parts: the number 
+of leading spaces, the exterior forward slash, the number of interior 
+spaces, and the exterior backslash. Filled diamonds have several interior 
+forward slashes and backslashes rather than interior spaces. Cracking this 
+pattern is how I wrote <i>diamonds.py</i>.</p>
+
+#### To Do
+<ul>
+<li>Create other shapes: triangles, rectangles, and rhombuses.</li>
+<li>Output the shapes to a text file instead of the screen.</li>
+</ul>
+
 ## #64 Seven-Segment Display Module
 <p>A seven-segment display is a type of LCD component used to display numbers in pocket calculators, microwave ovens, and other small electronic devices. Through different combinations of seven line-shaped segments in an LCD, a seven-segment display can represent the digits 0 through 9. They look like this:</p>
 <code>
