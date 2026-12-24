@@ -452,6 +452,25 @@ method.</p>
 <li>Let the user enter a message to display at the end of the countdown.</li>
 </ul>
 
+## #15 Deepcave
+<p>This program is an animation of a deep cave that descends forever into 
+the earth. Although short, this program takes advantage of the scrolling nature 
+of the computer screen to produce an interesting and unending visualization, 
+proof that it doesn’t take much code to produce something fun to watch. 
+This program is similar to Project 58, “Rainbow.”</p>
+
+### How It Works
+<p>This program takes advantage of the fact that printing new lines 
+eventually causes the previous lines to move up the screen. By printing a 
+slightly different gap on each line, the program creates a scrolling 
+animation that looks like the viewer is moving downward.</p>
+
+<p>The number of hashtag characters on the left side is tracked by the 
+<code>leftWidth</code> variable. The number of spaces in the middle is 
+tracked by the <code>gapWidth</code> variable. The number of hashtag 
+characters on the right side is calculated from <code>WIDTH - gapWidth - 
+leftWidth</code>. This ensures that each line is always the same width.</p>
+
 ## #64 Seven-Segment Display Module
 <p>A seven-segment display is a type of LCD component used to display numbers in pocket calculators, microwave ovens, and other small electronic devices. Through different combinations of seven line-shaped segments in an LCD, a seven-segment display can represent the digits 0 through 9. They look like this:</p>
 <code>
