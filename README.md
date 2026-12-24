@@ -452,7 +452,7 @@ method.</p>
 <li>Let the user enter a message to display at the end of the countdown.</li>
 </ul>
 
-## #15 Deepcave
+## #15 Deep Cave
 <p>This program is an animation of a deep cave that descends forever into 
 the earth. Although short, this program takes advantage of the scrolling nature 
 of the computer screen to produce an interesting and unending visualization, 
