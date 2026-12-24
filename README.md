@@ -522,6 +522,29 @@ on the screen.</p>
 <li>Add dice faces with seven, eight, or nine pips.</li>
 </ul>
 
+## #18 Dice Roller
+<p><i>Dungeons & Dragons</i> and other tabletop role-playing games use special 
+dice that can have 4, 8, 10, 12, or even 20 sides. These games also have a 
+specific notation for indicating which dice to roll. For example, 3d6 means 
+rolling three six-sided dice, while 1d10+2 means rolling one ten-sided die 
+and adding a two-point bonus to the roll. This program simulates this dice 
+rolling, in case you forgot to bring your own. It can also simulate rolling 
+dice that don’t physically exist, such as a 38-sided die.</p>
+
+### How It Works
+<p>Most of the code in this program is dedicated to ensuring that the input 
+the user entered is properly formatted. The actual random dice rolls 
+themselves are simple calls to <code>random.randint()</code>. This function 
+has no bias: each integer in the range passed to it is equally likely to be 
+returned. This makes <code>random.randint()</code> ideal for simulating 
+dice rolls.</p>
+
+#### To Do
+<ul>
+<li>Add a multiplication modifier to complement the addition and subtraction modifier.</li>
+<li>Add the ability to automatically remove the lowest die roll.</li>
+</ul>
+
 ## #64 Seven-Segment Display Module
 <p>A seven-segment display is a type of LCD component used to display numbers in pocket calculators, microwave ovens, and other small electronic devices. Through different combinations of seven line-shaped segments in an LCD, a seven-segment display can represent the digits 0 through 9. They look like this:</p>
 <code>
