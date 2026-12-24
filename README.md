@@ -545,6 +545,21 @@ dice rolls.</p>
 <li>Add the ability to automatically remove the lowest die roll.</li>
 </ul>
 
+## #19 Digital Clock
+<p>This program displays a digital clock with the current time. Rather than 
+render numeric characters directly, the <i>sevseg.py</i> module from 
+Project 64, “Seven-Segment Display Module,” generates the drawings for each 
+digit. This program is similar to Project 14, “Countdown.”</p>
+
+### How It Works
+<p>The digital clock program looks similar to Project 14, “Countdown.” Not 
+only do they both import the <i>sevseg.py</i>i module, but they must split 
+up the multiline strings returned by <code>sevseg.getSevSegStr()</code> 
+with the <code>splitlines()</code> method. This allows us to put a colon 
+made of asterisks in between the digits for the hour, minute, and second 
+sections of the clock. Compare this code with the code in Countdown to see 
+how it is similar and how it is different.</p>
+
 ## #64 Seven-Segment Display Module
 <p>A seven-segment display is a type of LCD component used to display numbers in pocket calculators, microwave ovens, and other small electronic devices. Through different combinations of seven line-shaped segments in an LCD, a seven-segment display can represent the digits 0 through 9. They look like this:</p>
 <code>
