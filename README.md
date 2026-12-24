@@ -494,6 +494,34 @@ pattern is how I wrote <i>diamonds.py</i>.</p>
 <li>Output the shapes to a text file instead of the screen.</li>
 </ul>
 
+## #17 Dice Math
+<p>This math quiz program rolls two to six dice whose sides you must add up 
+as quickly as possible. But this program operates as more than just 
+automated flash cards; it draws the faces of the dice to random places on 
+the screen. The ASCII-art aspect adds a fun twist while you practice 
+arithmetic.</p>
+
+### How It Works
+<p>The dice on the screen are represented by a dictionary stored in the 
+<code>canvas</code> variable. In Python, tuples are similar to lists, but their 
+contents cannot be changed. The keys to this dictionary are <code>(x, y)
+</code> tuples marking the position of a die’s top left corner, while the 
+values are one of the “dice tuples” in <code>ALL_DICE</code>. You can see in 
+lines 28 to 80 that each dice tuple contains a list of strings, which 
+graphically represents one possible die face, and an integer of how many 
+pips are on the die face. The program uses this information to display the 
+dice and calculate their sum total.</p>
+
+<p>Lines 174 to 177 render the data in the canvas dictionary on the screen in 
+a manner similar to how Project 13, “Conway’s Game of Life,” renders cells 
+on the screen.</p>
+
+#### To Do
+<ul>
+<li>Redesign the ASCII-art dice faces.</li>
+<li>Add dice faces with seven, eight, or nine pips.</li>
+</ul>
+
 ## #64 Seven-Segment Display Module
 <p>A seven-segment display is a type of LCD component used to display numbers in pocket calculators, microwave ovens, and other small electronic devices. Through different combinations of seven line-shaped segments in an LCD, a seven-segment display can represent the digits 0 through 9. They look like this:</p>
 <code>
