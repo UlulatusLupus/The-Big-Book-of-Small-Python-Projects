@@ -590,6 +590,21 @@ screen.</p>
 diamonds.</li>
 </ul>
 
+## #21 DNA Visualization
+<p>Deoxyribonucleic acid is a tiny molecule that exists in every cell of 
+our bodies and contains the blueprint for how our bodies grow. It looks 
+like a <i>double helix</i> (a sort of twisted ladder) of pairs of nucleotide 
+molecules: guanine, cytosine, adenine, and thymine. These are represented 
+by the letters G, C, A, and T. DNA is a long molecule; it’s microscopic, 
+but if it were stretched out, its 3 billion base pairs would be 2 meters 
+long! This program is a simple animation of DNA.</p>
+
+### How It Works
+<p>Similar to Project 15, “Deep Cave,” and Project 20, “Digital Stream,” 
+this program creates a scrolling animation by printing strings from the 
+<code>ROWS</code> list. The AT and CG pairs are inserted into each string 
+with the <code>format()</code> string method.</p>
+
 ## #64 Seven-Segment Display Module
 <p>A seven-segment display is a type of LCD component used to display numbers in pocket calculators, microwave ovens, and other small electronic devices. Through different combinations of seven line-shaped segments in an LCD, a seven-segment display can represent the digits 0 through 9. They look like this:</p>
 <code>
