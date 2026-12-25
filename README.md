@@ -605,6 +605,20 @@ this program creates a scrolling animation by printing strings from the
 <code>ROWS</code> list. The AT and CG pairs are inserted into each string 
 with the <code>format()</code> string method.</p>
 
+## #22 Ducklings
+<p>This program creates a scrolling field of ducklings. Each duckling has 
+slight variations: they can face left or right and have two different body 
+sizes, four types of eyes, two types of mouths, and three positions for 
+their wings. This gives us 96 different possible variations, which the 
+Ducklings program produces endlessly.</p>
+
+### How It Works
+<p>This program represents ducklings with a <code>Duckling</code>code> class. 
+The random features of each ducking are chosen in the <code>__init__()</code> 
+method of this class, while the various body parts of each duckling are 
+returned by the <code>getHeadStr()</code>, <code>getBodyStr()</code>, and 
+<code>getFeetStr()</code> methods.</p>
+
 ## #64 Seven-Segment Display Module
 <p>A seven-segment display is a type of LCD component used to display numbers in pocket calculators, microwave ovens, and other small electronic devices. Through different combinations of seven line-shaped segments in an LCD, a seven-segment display can represent the digits 0 through 9. They look like this:</p>
 <code>
