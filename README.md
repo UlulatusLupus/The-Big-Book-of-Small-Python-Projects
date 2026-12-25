@@ -583,6 +583,13 @@ time a line is printed. As long as a column’s integer is greater than
 that column. This produces the “digital stream” effect you see on the 
 screen.</p>
 
+#### To Do
+<ul>
+<li>Include characters besides just 1s and 0s.</li>
+<li>Include shapes besides lines, including rectangles, triangles, and 
+diamonds.</li>
+</ul>
+
 ## #64 Seven-Segment Display Module
 <p>A seven-segment display is a type of LCD component used to display numbers in pocket calculators, microwave ovens, and other small electronic devices. Through different combinations of seven line-shaped segments in an LCD, a seven-segment display can represent the digits 0 through 9. They look like this:</p>
 <code>
