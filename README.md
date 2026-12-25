@@ -560,6 +560,29 @@ made of asterisks in between the digits for the hour, minute, and second
 sections of the clock. Compare this code with the code in Countdown to see 
 how it is similar and how it is different.</p>
 
+## #20 Digital Stream
+<p>This program mimics the “digital stream” visualization from the science 
+fiction movie <i>The Matrix</i>. Random beads of binary “rain” stream up from 
+the bottom of the screen, creating a cool, hacker-like visualization. 
+(Unfortunately, due to the way text moves as the screen scrolls down, it’s 
+not possible to make the streams fall downward without using a module such 
+as <code>bext</code>.)</p>
+
+### How It Works
+<p>Like Project 15, “Deep Cave,” this program uses the scrolling caused by 
+<code>print()</code> calls to create an animation. Each column is 
+represented by an integer in the columns list: <code>columns[0]</code> is 
+an integer for the leftmost column, <code>columns[1]</code> is an integer 
+for the column to the right of that one, and so on. The program initially 
+sets these integers to <code>0</code>, meaning it prints <code>' '</code> 
+(an empty space string) instead of a stream in that column. Randomly, it 
+changes each integer to a value between <code>MIN_STREAM_LENGTH</code> and 
+<code>MAX_STREAM_LENGTH</code>. That integer decreases by <code>1</code> each 
+time a line is printed. As long as a column’s integer is greater than 
+<code>0</code>, the program prints a random <code>1</code> or <code>0</code> in 
+that column. This produces the “digital stream” effect you see on the 
+screen.</p>
+
 ## #64 Seven-Segment Display Module
 <p>A seven-segment display is a type of LCD component used to display numbers in pocket calculators, microwave ovens, and other small electronic devices. Through different combinations of seven line-shaped segments in an LCD, a seven-segment display can represent the digits 0 through 9. They look like this:</p>
 <code>
