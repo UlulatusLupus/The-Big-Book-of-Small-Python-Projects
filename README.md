@@ -691,6 +691,28 @@ to determine which numbers are factors.</p>
 passed to it. For example, <code>math.sqrt(25)</code> returns <code>5.0</code> 
 because 5 times itself is 25, making it the square root of 25.</p>
 
+## #25 Fast Draw
+<p>This program tests your reaction speed: press Enter as soon as you see 
+the word DRAW. But careful, though. Press it before DRAW appears, and you 
+lose. Are you the fastest keyboard in the west?</p>
+
+### How It Works
+<p>The <code>input()</code> function pauses the program while waiting for 
+the user to enter a string. This simple behavior means that we can’t create 
+real-time games with just <code>input()</code>. However, your programs will 
+buffer keyboard input, meaning that if you pressed the C, A, and T keys 
+before <code>input()</code> is called, those characters will be saved, and 
+they’ll appear immediately once <code>input()</code> executes.</p>
+
+<p>By recording the time just before the <code>input()</code> call on line 
+22 and the time just after the <code>input()</code> call on line 24, we can 
+determine how long the player took to press ENTER. However, if they pressed 
+enter before <code>input()</code> was called, the buffered enter press 
+causes <code>input()</code> to return immediately (usually in about 3 
+milliseconds). This is why line 26 checks if the time was less than 0.01 
+seconds, or 10 milliseconds, to determine that the player pressed enter too 
+soon.</p>
+
 ## #64 Seven-Segment Display Module
 <p>A seven-segment display is a type of LCD component used to display 
 numbers in pocket calculators, microwave ovens, and other small electronic 
