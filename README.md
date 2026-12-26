@@ -650,13 +650,53 @@ Curve fractal presented on lines 6 to 14 of the source code.</p>
 <p>Like Project 17, “Dice Math,” this program uses a dictionary stored in a 
 variable named <code>canvas</code> to record the lines of the drawing. The 
 keys are <code>(x, y)</code> tuples and the values are strings representing 
-the line shape to draw at those x, y coordinates on the screen. A full list of Unicode characters you can use in your Python programs is given in Appendix B.</p>
+the line shape to draw at those x, y coordinates on the screen. A full list 
+of Unicode characters you can use in your Python programs is given in 
+Appendix B.</p>
 
 <p>Line 126 has a function call to open() that passes an encoding='utf-8' 
-argument. The reasons are beyond the scope of this book, but this is necessary for Windows to write the line characters to a text file.</p>
+argument. The reasons are beyond the scope of this book, but this is 
+necessary for Windows to write the line characters to a text file.</p>
+
+## #24 Factor Finder
+<p>A number’s factors are any two other numbers that, when multiplied with 
+each other, produce the number. For example, 2 × 13 = 26, so 2 and 13 are 
+factors of 26. Also, 1 × 26 = 26, so 1 and 26 are also factors of 26. 
+Therefore, we say that 26 has four factors: 1, 2, 13, and 26.</p>.
+
+<p>If a number only has two factors (1 and itself), we call that a prime 
+number. Otherwise, we call it a composite number. Use the factor finder to 
+discover some new prime numbers! (Hint: Prime numbers always end with an 
+odd number that isn’t 5.) You can also have the computer calculate them 
+with Project 56, “Prime Numbers.”</p>
+
+<p>The math for this program isn’t too heavy, making it an ideal project for 
+beginners.</p>
+
+### How It Works
+<p>We can tell if a number is a factor of another number by checking if the 
+second number evenly divides the first number. For example, 7 is a factor 
+of 21 because 21 ÷ 7 is 3. This also gives us another of 21’s factors: 3. 
+However, 8 is not a factor of 21 because 21 ÷ 8 = 2.625. The fractional 
+remainder component tells us this equation did not divide evenly.</p>
+
+<p>The <code>%</code> mod operator will perform division and tell us if 
+there’s a remainder: <code>21 % 7</code> evaluates to <code>0</code>, 
+meaning there is no remainder and 7 is a factor of 21, whereas <code>21 % 
+8</code> evaluates to <code>1</code>, a nonzero value, meaning that 
+it isn’t a factor. The factor finder program uses this technique on line 35 
+to determine which numbers are factors.</p>
+
+<p>The <code>math.sqrt()</code> function returns the square root of the number 
+passed to it. For example, <code>math.sqrt(25)</code> returns <code>5.0</code> 
+because 5 times itself is 25, making it the square root of 25.</p>
 
 ## #64 Seven-Segment Display Module
-<p>A seven-segment display is a type of LCD component used to display numbers in pocket calculators, microwave ovens, and other small electronic devices. Through different combinations of seven line-shaped segments in an LCD, a seven-segment display can represent the digits 0 through 9. They look like this:</p>
+<p>A seven-segment display is a type of LCD component used to display 
+numbers in pocket calculators, microwave ovens, and other small electronic 
+devices. Through different combinations of seven line-shaped segments in an 
+LCD, a seven-segment display can represent the digits 0 through 9. They 
+look like this:</p>
 
 <pre>
    __         __    __          __    __   __    __    __
@@ -676,7 +716,8 @@ strings. The strings represent the top, middle, and bottom row of the
 numeric digits. Lines 27 to 75 have a long list of <code>if-elif</code> 
 statements for each digit (and the decimal point and minus sign) that 
 concatenates the rows of each digit to these strings. These three strings 
-are joined together with newlines on line 84 so that the function returns a single multiline string suitable to pass to <code>print()</code>.</p>
+are joined together with newlines on line 84 so that the function returns a 
+single multiline string suitable to pass to <code>print()</code>.</p>
 
 #### To Do
 <ul>
@@ -685,7 +726,8 @@ character string returned by <code>chr(9608)</code>.</li>
 <li>Look at the Wikipedia article for seven-segment displays to find out 
 how to display letters and then add those to <i>sevseg.py</i>.</li>
 <li>Learn about sixteen-segment displays from <a>https://en.wikipedia.
-org/wiki/Sixteen-segment_display</a> and create a <i>sixteenseg.py</i> module to generate numbers in that style.</li>
+org/wiki/Sixteen-segment_display</a> and create a <i>sixteenseg.py</i> 
+module to generate numbers in that style.</li>
 </ul>
 
 # Appendix A
@@ -843,8 +885,8 @@ number that follows is in hex.</p>
 <p>You can convert a decimal integer value to a string of the hexadecimal 
 number with the <code>hex()</code> function. You can convert a string of the 
 hexadecimal number to a decimal integer with the <code>int()</code> 
-function, passing <code>16</code> as the second argument. For example, enter the 
-following into the interactive shell:</p>
+function, passing <code>16</code> as the second argument. For example, 
+enter the following into the interactive shell:</p>
 
 <pre>
 >>> hex(9)
