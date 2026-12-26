@@ -102,9 +102,9 @@ Information Interchange (ASCII) is a mapping of text characters to numeric
 codes that computers used before Unicode replaced it. The playing cards in 
 this program are an example of ASCII art:</p>
 &nbsp___&nbsp&nbsp&nbsp&nbsp___
-<br>|A&nbsp&nbsp&nbsp&nbsp|&nbsp&nbsp|10&nbsp&nbsp|</br>
+<br>|A&nbsp&nbsp&nbsp&nbsp|&nbsp&nbsp|10&nbsp&nbsp|<br>
 |&nbsp&nbsp♣&nbsp&nbsp|&nbsp&nbsp|&nbsp&nbsp♦&nbsp&nbsp|
-<br>|__A|&nbsp&nbsp|_10|</br>
+<br>|__A|&nbsp&nbsp|_10|<br>
 <p>You can find other rules and the history of this card game 
 at <a>https://en.wikipedia.org/wiki/Blackjack</a>.</p>
 
@@ -155,7 +155,7 @@ and the y-coordinate represents its vertical position, just like in
 mathematics. However, unlike in mathematics, the origin point (0, 0) is in the 
 upper-left corner of the screen, and the y-coordinate increases as you go 
 down. The x-coordinate increases as the object moves right, just like in 
-mathematics. <a href="display">Figure 5-2</a> shows the coordinate system 
+mathematics. <a>Figure 5-2</a> shows the coordinate system 
 for your screen.</p>
 <img src="https://inventwithpython.com/bigbookpython/images/000023.png" alt="">
 <figcaption><p><a id="display">Figure 5-2</a>:The origin point (0, 0) is in 
@@ -260,9 +260,9 @@ modules by reading Chapter 17 of <i>Automate the Boring Stuff with Python</i> at
 
 #### To Do
 <ul>
-    <li>Add text inside some of the boxes for holidays.</li>
-    <li>Add text inside some of the boxes for reoccuring events.</li>
-    <li>Print a "mini" calendar that has dates without boxes.</li>
+<li>Add text inside some of the boxes for holidays.</li>
+<li>Add text inside some of the boxes for reoccuring events.</li>
+<li>Print a "mini" calendar that has dates without boxes.</li>
 </ul>
 
 ## #9 Carrot in a Box
@@ -317,8 +317,8 @@ org/wiki/Cho-han</a>.</p>
 <p>The <code>random.randint(1, 6)</code> call returns a random integer 
 between <code>1</code> and <code>6</code>, making it ideal for representing a 
 six-sided die roll. However, we also need to display the Japanese words for 
-the numbers one to six. Instead of having an <code>if</code> statement followed by 
-five <code>elif</code> statements, we have a dictionary, stored in 
+the numbers one to six. Instead of having an <code>if</code> statement 
+followed by five <code>elif</code> statements, we have a dictionary, stored in 
 <code>JAPANESE_NUMBERS</code>, that maps the integers <code>1</code> to 
 <code>6</code> to strings of the Japanese words. This is how line 57’s 
 <code>JAPANESE_NUMBERS[dice1]</code> and <code>JAPANESE_NUMBERS
@@ -425,8 +425,10 @@ in the simulation.</p>
 
 #### To Do
 <ul>
-<li>Adjust the percentage of cells that start as living, instead of always using 50 percent.</li>
-<li>Add the ability to read in the initial state from a text file, so the user can edit the starting cell states manually.</li>
+<li>Adjust the percentage of cells that start as living, instead of always 
+using 50 percent.</li>
+<li>Add the ability to read in the initial state from a text file, so the 
+user can edit the starting cell states manually.</li>
 </ul>
 
 ## #14 Countdown
@@ -541,7 +543,8 @@ dice rolls.</p>
 
 #### To Do
 <ul>
-<li>Add a multiplication modifier to complement the addition and subtraction modifier.</li>
+<li>Add a multiplication modifier to complement the addition and 
+subtraction modifier.</li>
 <li>Add the ability to automatically remove the lowest die roll.</li>
 </ul>
 
@@ -619,13 +622,33 @@ method of this class, while the various body parts of each duckling are
 returned by the <code>getHeadStr()</code>, <code>getBodyStr()</code>, and 
 <code>getFeetStr()</code> methods.</p>
 
+## #23 Etching Drawer
+<p>When you move a pen point around the screen with the WASD keys, the 
+etching drawer forms a picture by tracing a continuous line, like the <i>Etch 
+A Sketch</i> toy. Let your artistic side break out and see what images you can 
+create! This program also lets you save your drawings to a text file so you 
+can print them out later. Plus, you can copy and paste the WASD movements 
+of other drawings into this program, like the WASD commands for the Hilbert 
+Curve fractal presented on lines 6 to 14 of the source code.</p>
+
+### How It Works
+<p>Like Project 17, “Dice Math,” this program uses a dictionary stored in a 
+variable named <code>canvas</code> to record the lines of the drawing. The 
+keys are <code>(x, y)</code> tuples and the values are strings representing 
+the line shape to draw at those x, y coordinates on the screen. A full list of Unicode characters you can use in your Python programs is given in Appendix B.</p>
+
+<p>Line 126 has a function call to open() that passes an encoding='utf-8' 
+argument. The reasons are beyond the scope of this book, but this is necessary for Windows to write the line characters to a text file.</p>
+
 ## #64 Seven-Segment Display Module
 <p>A seven-segment display is a type of LCD component used to display numbers in pocket calculators, microwave ovens, and other small electronic devices. Through different combinations of seven line-shaped segments in an LCD, a seven-segment display can represent the digits 0 through 9. They look like this:</p>
-<code>
+
+<pre>
    __         __    __          __    __   __    __    __
   |  |    |   __|   __|  |__|  |__   |__     |  |__|  |__|
   |__|    |  |__    __|     |   __|  |__|    |  |__|   __|
-</code>
+</pre>
+
 <p>The benefit of this program is that other programs can import it as a 
 module. Project 14, “Countdown,” and Project 19, “Digital Clock,” import 
 the sevseg.py file so they can use its <code>getSevSegStr()</code> function.
@@ -649,3 +672,741 @@ how to display letters and then add those to <i>sevseg.py</i>.</li>
 <li>Learn about sixteen-segment displays from <a>https://en.wikipedia.
 org/wiki/Sixteen-segment_display</a> and create a <i>sixteenseg.py</i> module to generate numbers in that style.</li>
 </ul>
+
+# Appendix A
+## Tag Index
+<p>The projects in this book are marked with a set of tags that describe 
+the type of program they are. The first tag indicates their size: tiny (1 
+to 63 lines), short (64 to 127 lines), large (128 to 255 lines), and 
+extra-large (256 lines or more). The size tags are as follows:</p>
+<ol>
+<li><b>tiny</b>: #3 Bitmap Message, #7 Caesar Hacker, #12 Collatz Sequence, 
+#14 Countdown, #15 Deep Cave, #16 Diamonds, #19 Digital Clock, #20 Digital 
+Stream, #24 Factor Finder, #25 Fast Draw, #31 Guess the Number, #32 
+Gullible, #35 Hex Grid, #40 Leetspeak, #42 Magic Fortune Ball, #46 Million 
+Dice Roll Statistics Simulator, #49 Multiplication Table, #50 Ninety-Nine 
+Bottles, #52 Numeral Systems Counter, #56 Prime Numbers, #57 Progress Bar, 
+#58 Rainbow, #60 Rock Paper Scissors (Always-Win Version), #61 ROT13 Cipher,
+#65 Shining Carpet, #67 Sine Message, #72 sPoNgEcAsE, #74 Text-To-Speech 
+Talker</li>
+<li><b>short</b>: #1 Bagels, #2 Birthday Paradox, #5 Bouncing DVD Logo, #6 
+Caesar Cipher, #8 Calendar Maker, #10 Cho-Han, #13 Conway’s Game of Life, 
+#18 Dice Roller, #21 DNA Visualization, #26 Fibonacci, #29 Forest Fire Sim, 
+#51 niNety nniinE BoOttels, #53 Periodic Table of the Elements, #54 Pig Latin, 
+#55 Powerball Lottery, #59 Rock Paper Scissors, #64 Seven-Segment Display 
+Module, #66 Simple Substitution Cipher, #69 Snail Race, #71 Sound Mimic, 
+#76 Tic-Tac-Toe, #77 Tower of Hanoi, #80 Vigenère Cipher</li>
+<li><b>large</b>: #4 Blackjack, #9 Carrot in a Box, #11 Clickbait Headline 
+Generator, #17 Dice Math, #22 Ducklings, #23 Etching Drawer, #28 Flooder, 
+#30 Four in a Row, #33 Hacking Minigame, #34 Hangman and Guillotine, #36 
+Hourglass, #37 Hungry Robots, #39 Langton’s Ant, #41 Lucky Stars, #43 
+Mancala, #44 Maze Runner 2D, #47 Mondrian Art Generator, #48 Monty Hall 
+Problem, #62 Rotating Cube, #63 Royal Game of Ur, #68 Sliding Tile Puzzle, 
+#70 Soroban Japanese Abacus, #73 Sudoku Puzzle, #75 Three-Card Monte, #78 
+Trick Questions, #79 Twenty Forty-Eight, #81 Water Bucket Puzzle</li>
+<li><b>extra-large</b>: #27 Fish Tank, #38 J’accuse!, #45 Maze Runner 3D</li>
+</ol>
+
+<p>The remaining tags indicate the features of the program:</p>
+<ol>
+<li><b>artistic</b>: #3 Bitmap Message, #5 Bouncing DVD Logo, #13 Conway’s 
+Game of Life, #14 Countdown, #15 Deep Cave, #16 Diamonds, #17 Dice Math, 
+#19 Digital Clock, #20 Digital Stream, #21 DNA Visualization, #22 Ducklings,
+#23 Etching Drawer, #27 Fish Tank, #33 Hacking Minigame, #35 Hex Grid, #36 
+Hourglass, #39 Langton’s Ant, #45 Maze Runner 3D, #47 Mondrian Art 
+Generator, #58 Rainbow, #62 Rotating Cube, #65 Shining Carpet, #67 Sine 
+Message, #69 Snail Race, #70 Soroban Japanese Abacus</li>
+<li><b>beginner</b>: #3 Bitmap Message, #6 Caesar Cipher, #7 Caesar Hacker, #9 
+Carrot in a Box, #10 Cho-Han, #11 Clickbait Headline Generator, #12 Collatz 
+Sequence, #15 Deep Cave, #16 Diamonds, #20 Digital Stream, #24 Factor 
+Finder, #25 Fast Draw, #31 Guess the Number, #32 Gullible, #35 Hex Grid, 
+#40 Leetspeak, #42 Magic Fortune Ball, #46 Million Dice Roll Statistics 
+Simulator, #49 Multiplication Table, #50 Ninety-Nine Bottles, #58 Rainbow, 
+#65 Shining Carpet, #69 Snail Race, #71 Sound Mimic, #72 sPoNgEcAsE, #74 
+Text-To-Speech Talker</li>
+<li><b>bext</b>: #5 Bouncing DVD Logo, #27 Fish Tank, #28 Flooder, #29 Forest 
+Fire Sim, #36 Hourglass, #39 Langton’s Ant, #47 Mondrian Art Generator, #58 
+Rainbow</li>
+<li><b>board game</b>: #30 Four in a Row, #43 Mancala, #63 Royal Game of Ur, 
+#76 Tic-Tac-Toe</li>
+<li><b>card game</b>: #4 Blackjack, #75 Three-Card Monte</li>
+<li><b>cryptography</b>: #6 Caesar Cipher, #7 Caesar Hacker, #61 ROT13 Cipher, 
+#66 Simple Substitution Cipher, #80 Vigenère Cipher</li>
+<li><b>game</b>: #1 Bagels, #4 Blackjack, #9 Carrot in a Box, #10 Cho-Han, #17 
+Dice Math, #25 Fast Draw, #28 Flooder, #30 Four in a Row, #31 Guess the 
+Number, #33 Hacking Minigame, #34 Hangman and Guillotine, #37 Hungry Robots,
+#38 J’accuse!, #41 Lucky Stars, #43 Mancala, #44 Maze Runner 2D, #45 Maze 
+Runner 3D, #48 Monty Hall Problem, #59 Rock Paper Scissors, #60 Rock Paper 
+Scissors (Always-Win Version), #63 Royal Game of Ur, #68 Sliding Tile 
+Puzzle, #69 Snail Race, #71 Sound Mimic, #73 Sudoku Puzzle, #75 Three-Card 
+Monte, #76 Tic-Tac-Toe, #77 Tower of Hanoi Puzzle, #79 Twenty Forty-Eight, 
+#81 Water Bucket Puzzle</li>
+<li><b>humor</b>: #11 Clickbait Headline Generator, #32 Gullible, #38 
+J’accuse!, #42 Magic Fortune Ball, #55 Powerball Lottery, #60 Rock Paper 
+Scissors (Always-Win Version), #78 Trick Questions</li>
+<li><b>math</b>: #2 Birthday Paradox, #6 Caesar Cipher, #7 Caesar Hacker, #12 
+Collatz Sequence, #17 Dice Math, #24 Factor Finder, #26 Fibonacci, #46 
+Million Dice Roll Statistics Simulator, #48 Monty Hall Problem, #49 
+Multiplication Table, #52 Numeral Systems Counter, #56 Prime Numbers, #62 
+Rotating Cube, #66 Simple Substitution Cipher, #70 Soroban Japanese Abacus, 
+#80 Vigenère Cipher, #81 Water Bucket Puzzle</li>
+<li><b>maze</b>: #44 Maze Runner 2D, #45 Maze Runner 3D</li>
+<li><b>module</b>: #57 Progress Bar, #64 Seven-Segment Display Module</li>
+<li><b>multiplayer</b>: #41 Lucky Stars, #69 Snail Race</li>
+<li><b>object-oriented</b>: #22 Ducklings, #73 Sudoku Puzzle</li>
+<li><b>puzzle</b>: #1 Bagels, #33 Hacking Minigame, #34 Hangman and 
+Guillotine, #38 J’accuse!, #68 Sliding Tile Puzzle, #73 Sudoku Puzzle, #77 
+Tower of Hanoi Puzzle, #79 Twenty Forty-Eight, #81 Water Bucket Puzzle</li>
+<li><b>science</b>: #21 DNA Visualization, #53 Periodic Table of the 
+Elements</li>
+<li><b>scrolling</b>: #15 Deep Cave, #20 Digital Stream, #21 DNA 
+Visualization, #22 Ducklings, #50 Ninety-Nine Bottles, #51 niNety nniinE 
+BoOttels, #56 Prime Numbers, #58 Rainbow</li>
+<li><b>simulation</b>: #2 Birthday Paradox, #13 Conway’s Game of Life, #18 
+Dice Roller, #29 Forest Fire Sim, #36 Hourglass, #39 Langton’s Ant, #46 
+Million Dice Roll Statistics Simulator, #48 Monty Hall Problem, #55 
+Powerball Lottery, #70 Soroban Japanese Abacus</li>
+<li><b>two-player</b>: #9 Carrot in a Box, #30 Four in a Row, #43 Mancala, #63 
+Royal Game of Ur, #76 Tic-Tac-Toe</li>
+<li><b>word</b>: #11 Clickbait Headline Generator, #34 Hangman and Guillotine, 
+#40 Leetspeak, #51 niNety nniinE BoOttels, #54 Pig Latin, #72 
+sPoNgEcAsE</li>
+</ol>
+
+# Appendix B
+## Character Map
+<p>The <code>print()</code> function allows you to easily make any 
+character you can type on the keyboard appear on the screen. However, there 
+are many other characters you may like to display: the hearts, diamonds, 
+clubs, and spades card suits; lines; shaded boxes; arrows; music notes; and 
+so on. You can obtain string values of these characters by passing their 
+numeric code, called a Unicode code point, to the <code>chr()</code> 
+function. Text is stored on computers as a series of numbers, with each 
+character represented by a different number. This appendix contains a list 
+of such code points.</p>
+
+### Using the chr() and ord() Functions
+<p>Python’s built-in <code>chr()</code> function accepts an integer 
+argument and returns a string of the number’s character. The 
+<code>ord()</code> function does the opposite: it accepts a string argument 
+of a single character and returns the character’s number. This number is 
+the code point for the character in the Unicode standard.</p>
+
+<p>For example, enter the following into the interactive shell:</p>
+
+<pre>>>> chr(65)
+'A'
+>>> chr(66)
+'B'
+>>> chr(9829)
+'♥'
+</pre>
+
+<p>Not all numbers are valid code points for printable characters. The 
+terminal windows that show the text output of programs may be limited in 
+which characters they can display. The font the terminal window uses also 
+must support the character your program prints. The terminal window prints 
+a Unicode replacement character,</p>
+
+<img src="https://inventwithpython.com/bigbookpython/images/000009.png" alt="">
+
+<p>, for any character it is unable to print.</p>
+
+<p>Windows’ terminal window has a far more limited range of characters it 
+can display. This set is known as the Windows Glyph List 4, and it appears 
+in this appendix and on Wikipedia at <a>https://en.wikipedia.
+org/wiki/Windows_Glyph_List_4</a>.</p>
+
+<p>The code points for characters are often listed with a base-16 
+hexadecimal number, as opposed to the base-10 decimal numbers we are used 
+to. Instead of the decimal digits <code>0</code> to <code>9</code>, 
+hexadecimal has the digits <code>0</code> to <code>9</code> and then 
+continues with the letters <code>A</code> to <code>F</code>. Hexadecimal 
+numbers are often written with a <code>0x</code> prefix to denote that the 
+number that follows is in hex.</p>
+
+<p>You can convert a decimal integer value to a string of the hexadecimal 
+number with the <code>hex()</code> function. You can convert a string of the 
+hexadecimal number to a decimal integer with the <code>int()</code> 
+function, passing <code>16</code> as the second argument. For example, enter the 
+following into the interactive shell:</p>
+
+<pre>
+>>> hex(9)
+'0x9'
+>>> hex(10)
+'0xa'
+>>> hex(15)
+'0xf'
+>>> hex(16)
+'0x10'
+>>> hex(17)
+'0x11'
+>>> int('0x11', 16)
+17
+>>> int('11', 16)
+17
+</pre>
+
+<p>When calling the <code>chr()</code> function, you must pass a decimal 
+integer as the argument, not a hexadecimal string.</p>
+
+## Table of Code Points
+<p>The following are all the Unicode code points in the set known as 
+Windows Glyph List 4, which are the characters supported by the Windows 
+terminal program, Command Prompt. Both macOS and Linux can display more 
+characters than are in this list, but to keep your Python programs 
+compatible, I recommend you stick to the characters in this table.</p>
+
+<ol>
+<li>32 &lt;space&gt;</li>
+<li>33 !</li>
+<li>34 "</li>
+<li>35 #</li>
+<li>36 $</li>
+<li>37 %</li>
+<li>38 &</li>
+<li>39 '</li>
+<li>40 (</li>
+<li>41 )</li>
+<li>42 *</li>
+<li>43 +</li>
+<li>44 ,</li>
+<li>45 -</li>
+<li>46 .</li>
+<li>47 /</li>
+<li>48 0</li>
+<li>49 1</li>
+<li>50 2</li>
+<li>51 3</li>
+<li>52 4</li>
+<li>53 5</li>
+<li>54 6</li>
+<li>55 7</li>
+<li>56 8</li>
+<li>57 9</li>
+<li>58 :</li>
+<li>59 ;</li>
+<li>60 <</li>
+<li>61 =</li>
+<li>62 ></li>
+<li>63 ?</li>
+<li>64 @</li>
+<li>65 A</li>
+<li>66 B</li>
+<li>67 C</li>
+<li>68 D</li>
+<li>69 E</li>
+<li>70 F</li>
+<li>71 G</li>
+<li>72 H</li>
+<li>73 I</li>
+<li>74 J</li>
+<li>75 K</li>
+<li>76 L</li>
+<li>77 M</li>
+<li>78 N</li>
+<li>79 O</li>
+<li>80 P</li>
+<li>81 Q</li>
+<li>82 R</li>
+<li>83 S</li>
+<li>84 T</li>
+<li>85 U</li>
+<li>86 V</li>
+<li>87 W</li>
+<li>88 X</li>
+<li>89 Y</li>
+<li>90 Z</li>
+<li>91 [</li>
+<li>92 \</li>
+<li>93 ]</li>
+<li>94 ^</li>
+<li>95 _</li>
+<li>96 `</li>
+<li>97 a</li>
+<li>98 b</li>
+<li>99 c</li>
+<li>100 d</li>
+<li>101 e</li>
+<li>102 f</li>
+<li>103 g</li>
+<li>104 h</li>
+<li>105 i</li>
+<li>106 j</li>
+<li>107 k</li>
+<li>108 l</li>
+<li>109 m</li>
+<li>110 n</li>
+<li>111 o</li>
+<li>112 p</li>
+<li>113 q</li>
+<li>114 r</li>
+<li>115 s</li>
+<li>116 t</li>
+<li>117 u</li>
+<li>118 v</li>
+<li>119 w</li>
+<li>120 x</li>
+<li>121 y</li>
+<li>122 z</li>
+<li>123 {</li>
+<li>124 |</li>
+<li>125 }</li>
+<li>126 ~</li>
+<li>161 ¡</li>
+<li>162 ¢</li>
+<li>163 £</li>
+<li>164 ¤</li>
+<li>165 ¥</li>
+<li>166 ¦</li>
+<li>167 §</li>
+<li>168 ¨</li>
+<li>169 ©</li>
+<li>170 ª</li>
+<li>171 «</li>
+<li>172 ¬</li>
+<li>173 -</li>
+<li>174 ®</li>
+<li>175 ¯</li>
+<li>176 °</li>
+<li>177 ±</li>
+<li>178 ²</li>
+<li>179 ³</li>
+<li>180 ´</li>
+<li>181 µ</li>
+<li>182 ¶</li>
+<li>183 ·</li>
+<li>184 ¸</li>
+<li>185 ¹</li>
+<li>186 º</li>
+<li>187 »</li>
+<li>188 ¼</li>
+<li>189 ½</li>
+<li>190 ¾</li>
+<li>191 ¿</li>
+<li>192 À</li>
+<li>193 Á</li>
+<li>194 Â</li>
+<li>195 Ã</li>
+<li>196 Ä</li>
+<li>197 Å</li>
+<li>198 Æ</li>
+<li>199 Ç</li>
+<li>200 È</li>
+<li>201 É</li>
+<li>202 Ê</li>
+<li>203 Ë</li>
+<li>204 Ì</li>
+<li>205 Í</li>
+<li>206 Î</li>
+<li>207 Ï</li>
+<li>209 Ñ</li>
+<li>210 Ò</li>
+<li>211 Ó</li>
+<li>212 Ô</li>
+<li>213 Õ</li>
+<li>214 Ö</li>
+<li>215 ×</li>
+<li>216 Ø</li>
+<li>217 Ù</li>
+<li>218 Ú</li>
+<li>219 Û</li>
+<li>220 Ü</li>
+<li>221 Ý</li>
+<li>223 ß</li>
+<li>224 à</li>
+<li>225 á</li>
+<li>226 â</li>
+<li>227 ã</li>
+<li>228 ä</li>
+<li>229 å</li>
+<li>230 æ</li>
+<li>231 ç</li>
+<li>232 è</li>
+<li>233 é</li>
+<li>234 ê</li>
+<li>235 ë</li>
+<li>236 ì</li>
+<li>237 í</li>
+<li>238 î</li>
+<li>239 ï</li>
+<li>241 ñ</li>
+<li>242 ò</li>
+<li>243 ó</li>
+<li>244 ô</li>
+<li>245 õ</li>
+<li>246 ö</li>
+<li>247 ÷</li>
+<li>248 ø</li>
+<li>249 ù</li>
+<li>250 ú</li>
+<li>251 û</li>
+<li>252 ü</li>
+<li>253 ý</li>
+<li>255 ÿ</li>
+<li>256 Ā</li>
+<li>257 ā</li>
+<li>258 Ă</li>
+<li>259 ă</li>
+<li>260 Ą</li>
+<li>261 ą</li>
+<li>262 Ć</li>
+<li>263 ć</li>
+<li>268 Č</li>
+<li>269 č</li>
+<li>270 Ď</li>
+<li>271 ď</li>
+<li>272 Đ</li>
+<li>273 đ</li>
+<li>274 Ē</li>
+<li>275 ē</li>
+<li>278 Ė</li>
+<li>279 ė</li>
+<li>280 Ę</li>
+<li>281 ę</li>
+<li>282 Ě</li>
+<li>283 ě</li>
+<li>286 Ğ</li>
+<li>287 ğ</li>
+<li>290 Ģ</li>
+<li>291 ģ</li>
+<li>298 Ī</li>
+<li>299 ī</li>
+<li>302 Į</li>
+<li>303 į</li>
+<li>304 İ</li>
+<li>305 ı</li>
+<li>310 Ķ</li>
+<li>311 ķ</li>
+<li>313 Ĺ</li>
+<li>314 ĺ</li>
+<li>315 Ļ</li>
+<li>316 ļ</li>
+<li>317 Ľ</li>
+<li>318 ľ</li>
+<li>321 Ł</li>
+<li>322 ł</li>
+<li>323 Ń</li>
+<li>324 ń</li>
+<li>325 Ņ</li>
+<li>326 ņ</li>
+<li>327 Ň</li>
+<li>328 ň</li>
+<li>332 Ō</li>
+<li>333 ō</li>
+<li>336 Ő</li>
+<li>337 ő</li>
+<li>338 Œ</li>
+<li>339 œ</li>
+<li>340 Ŕ</li>
+<li>341 ŕ</li>
+<li>342 Ŗ</li>
+<li>343 ŗ</li>
+<li>344 Ř</li>
+<li>345 ř</li>
+<li>346 Ś</li>
+<li>347 ś</li>
+<li>350 Ş</li>
+<li>351 ş</li>
+<li>352 Š</li>
+<li>353 š</li>
+<li>354 Ţ</li>
+<li>355 ţ</li>
+<li>356 Ť</li>
+<li>357 ť</li>
+<li>362 Ū</li>
+<li>363 ū</li>
+<li>366 Ů</li>
+<li>367 ů</li>
+<li>368 Ű</li>
+<li>369 ű</li>
+<li>370 Ų</li>
+<li>371 ų</li>
+<li>376 Ÿ</li>
+<li>377 Ź</li>
+<li>378 ź</li>
+<li>379 Ż</li>
+<li>380 ż</li>
+<li>381 Ž</li>
+<li>382 ž</li>
+<li>402 ƒ</li>
+<li>710 ˆ</li>
+<li>711 ˇ</li>
+<li>728 ˘</li>
+<li>729 ˙</li>
+<li>731 ˛</li>
+<li>732 ˜</li>
+<li>733 ˝</li>
+<li>900 ΄</li>
+<li>901 ΅</li>
+<li>902 Ά</li>
+<li>904 Έ</li>
+<li>905 Ή</li>
+<li>906 Ί</li>
+<li>908 Ό</li>
+<li>910 Ύ</li>
+<li>911 Ώ</li>
+<li>912 ΐ</li>
+<li>913 Α</li>
+<li>914 Β</li>
+<li>915 Γ</li>
+<li>916 Δ</li>
+<li>917 Ε</li>
+<li>918 Ζ</li>
+<li>919 Η</li>
+<li>920 Θ</li>
+<li>921 Ι</li>
+<li>922 Κ</li>
+<li>923 Λ</li>
+<li>924 Μ</li>
+<li>925 Ν</li>
+<li>926 Ξ</li>
+<li>927 Ο</li>
+<li>928 Π</li>
+<li>929 Ρ</li>
+<li>931 Σ</li>
+<li>932 Τ</li>
+<li>933 Υ</li>
+<li>934 Φ</li>
+<li>935 Χ</li>
+<li>936 Ψ</li>
+<li>937 Ω</li>
+<li>938 Ϊ</li>
+<li>939 Ϋ</li>
+<li>940 ά</li>
+<li>941 έ</li>
+<li>942 ή</li>
+<li>943 ί</li>
+<li>944 ΰ</li>
+<li>945 α</li>
+<li>946 β</li>
+<li>947 γ</li>
+<li>948 δ</li>
+<li>949 ε</li>
+<li>950 ζ</li>
+<li>951 η</li>
+<li>952 θ</li>
+<li>953 ι</li>
+<li>954 κ</li>
+<li>955 λ</li>
+<li>956 μ</li>
+<li>957 ν</li>
+<li>958 ξ</li>
+<li>959 ο</li>
+<li>960 π</li>
+<li>961 ρ</li>
+<li>962 ς</li>
+<li>963 σ</li>
+<li>964 τ</li>
+<li>965 υ</li>
+<li>966 φ</li>
+<li>967 χ</li>
+<li>968 ψ</li>
+<li>969 ω</li>
+<li>970 ϊ</li>
+<li>971 ϋ</li>
+<li>972 ό</li>
+<li>973 ύ</li>
+<li>974 ώ</li>
+<li>1025 Ё</li>
+<li>1026 Ђ</li>
+<li>1027 Ѓ</li>
+<li>1028 Є</li>
+<li>1029 Ѕ</li>
+<li>1030 І</li>
+<li>1031 Ї</li>
+<li>1032 Ј</li>
+<li>1033 Љ</li>
+<li>1034 Њ</li>
+<li>1035 Ћ</li>
+<li>1036 Ќ</li>
+<li>1038 Ў</li>
+<li>1039 Џ</li>
+<li>1040 А</li>
+<li>1041 Б</li>
+<li>1042 В</li>
+<li>1043 Г</li>
+<li>1044 Д</li>
+<li>1045 Е</li>
+<li>1046 Ж</li>
+<li>1047 З</li>
+<li>1048 И</li>
+<li>1049 Й</li>
+<li>1050 К</li>
+<li>1051 Л</li>
+<li>1052 М</li>
+<li>1053 Н</li>
+<li>1054 О</li>
+<li>1055 П</li>
+<li>1056 Р</li>
+<li>1057 С</li>
+<li>1058 Т</li>
+<li>1059 У</li>
+<li>1060 Ф</li>
+<li>1061 Х</li>
+<li>1062 Ц</li>
+<li>1063 Ч</li>
+<li>1064 Ш</li>
+<li>1065 Щ</li>
+<li>1066 Ъ</li>
+<li>1067 Ы</li>
+<li>1068 Ь</li>
+<li>1069 Э</li>
+<li>1070 Ю</li>
+<li>1071 Я</li>
+<li>1072 а</li>
+<li>1073 б</li>
+<li>1074 в</li>
+<li>1075 г</li>
+<li>1076 д</li>
+<li>1077 е</li>
+<li>1078 ж</li>
+<li>1079 з</li>
+<li>1080 и</li>
+<li>1081 й</li>
+<li>1082 к</li>
+<li>1083 л</li>
+<li>1084 м</li>
+<li>1085 н</li>
+<li>1086 о</li>
+<li>1087 п</li>
+<li>1088 р</li>
+<li>1089 с</li>
+<li>1090 т</li>
+<li>1091 у</li>
+<li>1092 ф</li>
+<li>1093 х</li>
+<li>1094 ц</li>
+<li>1095 ч</li>
+<li>1096 ш</li>
+<li>1097 щ</li>
+<li>1098 ъ</li>
+<li>1099 ы</li>
+<li>1100 ь</li>
+<li>1101 э</li>
+<li>1102 ю</li>
+<li>1103 я</li>
+<li>1105 ё</li>
+<li>1106 ђ</li>
+<li>1107 ѓ</li>
+<li>1108 є</li>
+<li>1109 ѕ</li>
+<li>1110 і</li>
+<li>1111 ї</li>
+<li>1112 ј</li>
+<li>1113 љ</li>
+<li>1114 њ</li>
+<li>1115 ћ</li>
+<li>1116 ќ</li>
+<li>1118 ў</li>
+<li>1119 џ</li>
+<li>1168 Ґ</li>
+<li>1169 ґ</li>
+<li>8211 –</li>
+<li>8212 —</li>
+<li>8213 ―</li>
+<li>8216 ‘</li>
+<li>8217 ’</li>
+<li>8218 ‚</li>
+<li>8220 “</li>
+<li>8221 ”</li>
+<li>8222 „</li>
+<li>8224 †</li>
+<li>8225 ‡</li>
+<li>8226 •</li>
+<li>8230 …</li>
+<li>8240 ‰</li>
+<li>8249 ‹</li>
+<li>8250 ›</li>
+<li>8319 ⁿ</li>
+<li>8359 ₧</li>
+<li>8364 €</li>
+<li>8470 №</li>
+<li>8482 ™</li>
+<li>8729 ∙</li>
+<li>8730 √</li>
+<li>8734 ∞</li>
+<li>8745 ∩</li>
+<li>8776 ≈</li>
+<li>8801 ≡</li>
+<li>8804 ≤</li>
+<li>8805 ≥</li>
+<li>8976 ⌐</li>
+<li>8992 ⌠</li>
+<li>8993 ⌡</li>
+<li>9472 ─</li>
+<li>9474 │</li>
+<li>9484 ┌</li>
+<li>9488 ┐</li>
+<li>9492 └</li>
+<li>9496 ┘</li>
+<li>9500 ├</li>
+<li>9508 ┤</li>
+<li>9516 ┬</li>
+<li>9524 ┴</li>
+<li>9532 ┼</li>
+<li>9552 ═</li>
+<li>9553 ║</li>
+<li>9554 ╒</li>
+<li>9555 ╓</li>
+<li>9556 ╔</li>
+<li>9557 ╕</li>
+<li>9558 ╖</li>
+<li>9559 ╗</li>
+<li>9560 ╘</li>
+<li>9561 ╙</li>
+<li>9562 ╚</li>
+<li>9563 ╛</li>
+<li>9564 ╜</li>
+<li>9565 ╝</li>
+<li>9566 ╞</li>
+<li>9567 ╟</li>
+<li>9568 ╠</li>
+<li>9569 ╡</li>
+<li>9570 ╢</li>
+<li>9571 ╣</li>
+<li>9572 ╤</li>
+<li>9573 ╥</li>
+<li>9574 ╦</li>
+<li>9575 ╧</li>
+<li>9576 ╨</li>
+<li>9577 ╩</li>
+<li>9578 ╪</li>
+<li>9579 ╫</li>
+<li>9580 ╬</li>
+<li>9600 ▀</li>
+<li>9604 ▄</li>
+<li>9608 █</li>
+<li>9612 ▌</li>
+<li>9616 ▐</li>
+<li>9617 ░</li>
+<li>9618 ▒</li>
+<li>9619 ▓</li>
+<li>9632 ■</li>
+<li>9633 □</li>
+<li>9642 ▪</li>
+<li>9643 ▫</li>
+<li>9644 ▬</li>
+<li>9650 ▲</li>
+<li>9658 ►</li>
+<li>9660 ▼</li>
+<li>9668 ◄</li>
+<li>9674 ◊</li>
+<li>9675 ○</li>
+<li>9679 ●</li>
+<li>9688 ◘</li>
+<li>9689 ◙</li>
+<li>9702 ◦</li>
+<li>9786 ☺</li>
+<li>9787 ☻</li>
+<li>9788 ☼</li>
+<li>9792 ♀</li>
+<li>9794 ♂</li>
+<li>9824 ♠</li>
+<li>9827 ♣</li>
+<li>9829 ♥</li>
+<li>9830 ♦</li>
+<li>9834 ♪</li>
+<li>9835 ♫</li>
+</ol>
